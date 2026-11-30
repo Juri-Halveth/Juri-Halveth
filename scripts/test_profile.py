@@ -71,9 +71,10 @@ class ProfileEntryTests(unittest.TestCase):
             primary_routes = (
                 f'https://juri-halveth.github.io/{prefix}',
                 'https://juri-halveth.github.io/universum/',
-                'https://juri-halveth.github.io/console-only/',
+                'https://juri-halveth.github.io/console-only/?spur=gg24',
                 f'https://juri-halveth.github.io/{prefix}profil/',
                 f'https://juri-halveth.github.io/{prefix}suche/',
+                name.replace('README', 'TECHNICAL-MAP'),
             )
             positions = []
             for url in primary_routes:

@@ -4,10 +4,11 @@
 
 **Ich entwickle und untersuche die Schnittstellen zwischen Systemen.**
 
-Wähle ein technisches Gebiet und öffne direkt die zugehörige Funktion, Gegenprobe oder Builddefinition. Die Beispiele verbinden 6 ausgewählte öffentliche Repositories durch nachvollziehbare Arbeitsschritte.
+Hier kannst du [Textvarianten wiedergeben](#text-replay), [eine ältere Tresordatei mit Testdaten öffnen](#vault-compatibility) oder [vier GG24-Ereignisse erkunden](#gg24-timeline). Die drei Einstiege vom 30.11.2026 ergänzen die zwölf Arbeitsproben vom 20.10.2026. Insgesamt umfasst die Karte 7 ausgewählte öffentliche Repositories.
 
-Quellprüfung: 2026-10-20 · 6 / 12
+Quellprüfung: 2026-11-30 · 7 / 15
 
+- [Zum Ausprobieren](#try-it)
 - [Oberflächen & lokale Schnittstellen](#interfaces)
 - [Entscheidungen & Zustände](#state)
 - [Security-Logik & Gegenproben](#security)
@@ -33,6 +34,57 @@ Quellprüfung: 2026-10-20 · 6 / 12
 **Zeit und Beobachtungsgrenzen im Modell führen**
 
 [Animation an Sichtbarkeit und Nutzerwunsch binden](#browser-motion) · [Bildänderungen innerhalb eines Prüfbereichs messen](#pixel-comparison) · [Ein Grafikmodell mit Grenzfall prüfen](#optics-counterexample)
+
+<a id="try-it"></a>
+## Zum Ausprobieren
+
+<a id="text-replay"></a>
+### SCARLET · Zwei Textfassungen wiedergeben
+
+**Textvariante, Elternzustand und JSON-Export**
+
+JavaScript · JSON · Node.js
+
+[SCARLET öffnen](https://juri-halveth.github.io/halveth-scarlet/?lang=de#raum), „Entwurf A“ mit „Eigenen Keim setzen“ übernehmen und mit „Variante erzeugen“ daraus „Entwurf B“ ableiten. „Replay prüfen“ rekonstruiert das Protokoll aus den aufgezeichneten Schritten. „JSON mitnehmen“ exportiert das Protokoll.
+
+**Prüfumfang:** Der Kerntest rekonstruiert das Textprotokoll und vergleicht den erneuten Export mit dem Original. Die sichtbare Zellbewegung hat einen eigenen Modellzustand.
+
+**Quellcode und Gegenprobe**
+
+- Implementierung — [Juri-Halveth/halveth-scarlet/forschung/weltkeimwerk/core.js:150](https://github.com/Juri-Halveth/halveth-scarlet/blob/486ca23a741e76afcab8227f82a30857a8b78cd1/forschung/weltkeimwerk/core.js#L150-L158) · `486ca23`
+- Gegenprobe — [Juri-Halveth/halveth-scarlet/tests/gstar-core.test.cjs:236](https://github.com/Juri-Halveth/halveth-scarlet/blob/486ca23a741e76afcab8227f82a30857a8b78cd1/tests/gstar-core.test.cjs#L236-L247) · `486ca23`
+
+<a id="vault-compatibility"></a>
+### Tresor · Einen Eintrag im älteren Datenformat öffnen
+
+**Verschlüsselte Datei und aktueller Leser**
+
+Python · pytest
+
+Nach der [Entwicklungsinstallation](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/README.md#L55-L63) im Repository `python -m pytest tests/test_vault.py -k old_vault_without_focus` ausführen. Der Test schreibt eine verschlüsselte Beispieldatei mit einem Eintrag und öffnet sie in einer neuen Sitzung.
+
+**Prüfumfang:** Die Datei bildet das frühere Format ohne Feld `focus` nach. Der Test erwartet einen geladenen Eintrag und einen leeren Fokusbereich.
+
+**Quellcode und Gegenprobe**
+
+- Implementierung — [Juri-Halveth/halveth-tresor/src/tresor/vault.py:270](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/src/tresor/vault.py#L270-L285) · `ecc5e34`
+- Gegenprobe — [Juri-Halveth/halveth-tresor/tests/test_vault.py:396](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/tests/test_vault.py#L396-L410) · `ecc5e34`
+
+<a id="gg24-timeline"></a>
+### KORRIDOT · Vier GG24-Ereignisse erkunden
+
+**Zeitspur, Ereignisauswahl und öffentliche Quellen**
+
+JavaScript · Node.js
+
+Die [GG24-Zeitspur öffnen](https://juri-halveth.github.io/console-only/?spur=gg24). Die Liste enthält einen Antrag, zwei Berichte und eine Ausschüttung. „Zwischenbericht · Dezember 2025“ anklicken. Die Detailansicht zeigt das Veröffentlichungsdatum, den Zahlenstand und den Link zum Originalbericht.
+
+**Prüfumfang:** Der Node-Test prüft die vier hinterlegten Ereignisdaten, ihre Reihenfolge und ausgewählte Angaben aus den Berichten und Transaktionsbelegen. Die Browseransicht lädt die veröffentlichte Datendatei.
+
+**Quellcode und Gegenprobe**
+
+- Implementierung — [Juri-Halveth/console-only/docs/preview.js:2075](https://github.com/Juri-Halveth/console-only/blob/88ba432fbad5149d9e82584b3ece30e1ca8222a2/docs/preview.js#L2075-L2089) · `88ba432`
+- Gegenprobe — [Juri-Halveth/console-only/tests/gg24-funding.test.mjs:4](https://github.com/Juri-Halveth/console-only/blob/88ba432fbad5149d9e82584b3ece30e1ca8222a2/tests/gg24-funding.test.mjs#L4-L12) · `88ba432`
 
 <a id="interfaces"></a>
 ## Oberflächen & lokale Schnittstellen

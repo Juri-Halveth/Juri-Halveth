@@ -4,9 +4,9 @@
 
 Ich entwickle lokale Werkzeuge, Webanwendungen und interaktive Modelle. **HALVETH** verbindet diese Arbeiten mit ihren Quellständen und Prüfungen. Python · JavaScript · Windows · browserlokale Anwendungen.
 
-**Hier einsteigen:** [HALVETH · Start](https://juri-halveth.github.io/) · [Projektuniversum](https://juri-halveth.github.io/universum/) · [KORRIDOT · Zeitspur](https://juri-halveth.github.io/console-only/) · [Profil & Zusammenarbeit](https://juri-halveth.github.io/profil/)
+**Hier einsteigen:** [HALVETH · Start](https://juri-halveth.github.io/) · [Projektuniversum](https://juri-halveth.github.io/universum/) · [KORRIDOT · GG24-Zeitspur](https://juri-halveth.github.io/console-only/?spur=gg24) · [Profil & Zusammenarbeit](https://juri-halveth.github.io/profil/)
 
-**[Öffentlichen Bestand durchsuchen](https://juri-halveth.github.io/suche/)** · Projekte, Quellen und Verbindungen mit ihrem jeweiligen Beobachtungszeitpunkt.
+**[Öffentlichen Bestand durchsuchen](https://juri-halveth.github.io/suche/)** · Projekte, Quellen und Verbindungen mit ihrem jeweiligen Beobachtungszeitpunkt. [Funktionen und Gegenproben ansehen](TECHNICAL-MAP.md).
 
 ## Vier ausgewählte Arbeiten
 

@@ -4,9 +4,9 @@
 
 I build local tools, web applications and interactive models. **HALVETH** connects this work to its source revisions and checks. Python · JavaScript · Windows · browser-local applications.
 
-**Start here:** [HALVETH · Home](https://juri-halveth.github.io/en/) · [Project universe](https://juri-halveth.github.io/universum/) · [KORRIDOT · Timeline](https://juri-halveth.github.io/console-only/) · [Profile & collaboration](https://juri-halveth.github.io/en/profil/)
+**Start here:** [HALVETH · Home](https://juri-halveth.github.io/en/) · [Project universe](https://juri-halveth.github.io/universum/) · [KORRIDOT · GG24 timeline](https://juri-halveth.github.io/console-only/?spur=gg24) · [Profile & collaboration](https://juri-halveth.github.io/en/profil/)
 
-**[Search the public collection](https://juri-halveth.github.io/en/suche/)** · Projects, sources and connections with their respective observation timestamps.
+**[Search the public collection](https://juri-halveth.github.io/en/suche/)** · Projects, sources and connections with their respective observation timestamps. [Explore functions and their tests](TECHNICAL-MAP.en.md).
 
 ## Four selected projects
 
