@@ -10,15 +10,15 @@ class TechnicalMapTests(unittest.TestCase):
         self.data=json.loads((Path(__file__).resolve().parents[1]/'data/technical-map.json').read_text(encoding='utf-8'))
     def test_catalog_and_localized_outputs(self):
         validate(self.data)
-        self.assertEqual(self.data['counts'], dict(areas=6, samples=12, connections=4, repositories=6, sourceFiles=24))
-        self.assertEqual(len(self.data['areas']), 6)
-        self.assertEqual(len(self.data['items']), 12)
+        self.assertEqual(self.data['counts'], dict(areas=7, samples=15, connections=4, repositories=7, sourceFiles=30))
+        self.assertEqual(len(self.data['areas']), 7)
+        self.assertEqual(len(self.data['items']), 15)
         self.assertEqual(len(self.data['connections']), 4)
-        self.assertEqual(len({e['repository'] for i in self.data['items'] for e in i['evidence']}), 6)
-        self.assertEqual(sum(len(i['evidence']) for i in self.data['items']), 25)
+        self.assertEqual(len({e['repository'] for i in self.data['items'] for e in i['evidence']}), 7)
+        self.assertEqual(sum(len(i['evidence']) for i in self.data['items']), 31)
         for lang in ('de','en','ru'):
             out=render(self.data,lang)
-            self.assertIn('6 / 12',out)
+            self.assertIn('7 / 15',out)
             self.assertNotIn('{repositories}',out)
             for row in self.data['items']:
                 self.assertEqual(out.count('<a id="'+row['id']+'"></a>'),1)
@@ -58,8 +58,9 @@ class TechnicalMapTests(unittest.TestCase):
         validate(self.data)
 
     def test_source_bytes_reject_a_well_formed_but_wrong_hash(self):
-        payload = ('line\n' * 2000).encode('utf-8')
         sample = copy.deepcopy(self.data)
+        last_line = max(e['endLine'] for item in sample['items'] for e in item['evidence'])
+        payload = b'line\n' * last_line
         for item in sample['items']:
             for evidence in item['evidence']:
                 evidence['sha256'] = hashlib.sha256(payload).hexdigest()
@@ -86,7 +87,7 @@ class TechnicalMapTests(unittest.TestCase):
             validate(sample)
         for lang in ('de','en','ru'):
             sample = copy.deepcopy(self.data)
-            sample['introduction'][lang] = sample['introduction'][lang].replace('6 ', '7 ')
+            sample['introduction'][lang] = sample['introduction'][lang].replace('7 ', '8 ')
             with self.assertRaisesRegex(ValueError, 'actual repository count'):
                 validate(sample)
 

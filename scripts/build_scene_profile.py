@@ -65,8 +65,9 @@ direct_copy = {
     'de': {
         'title': 'Juri · Entwickler',
         'intro': 'Ich entwickle lokale Werkzeuge, Webanwendungen und interaktive Modelle. **HALVETH** verbindet diese Arbeiten mit ihren Quellständen und Prüfungen. Python · JavaScript · Windows · browserlokale Anwendungen.',
-        'quick': '**Hier einsteigen:** [HALVETH · Start](https://juri-halveth.github.io/) · [Projektuniversum](https://juri-halveth.github.io/universum/) · [KORRIDOT · Zeitspur](https://juri-halveth.github.io/console-only/) · [Profil & Zusammenarbeit](https://juri-halveth.github.io/profil/)',
+        'quick': '**Hier einsteigen:** [HALVETH · Start](https://juri-halveth.github.io/) · [Projektuniversum](https://juri-halveth.github.io/universum/) · [KORRIDOT · GG24-Zeitspur](https://juri-halveth.github.io/console-only/?spur=gg24) · [Profil & Zusammenarbeit](https://juri-halveth.github.io/profil/)',
         'network': '**[Öffentlichen Bestand durchsuchen](https://juri-halveth.github.io/suche/)** · Projekte, Quellen und Verbindungen mit ihrem jeweiligen Beobachtungszeitpunkt.',
+        'examples': 'Funktionen und Gegenproben ansehen',
         'heading': 'Vier ausgewählte Arbeiten',
         'lead': 'Vier ausgewählte Einstiege. Der Katalog mit 18 öffentlichen Projekt- und Quelleneinträgen vom 01.11.2026 ist eine datierte Auswahl. Den neu beobachteten öffentlichen Repository-Bestand führt die Netzsuche mit eigenem Zeitstempel. Die ersten beiden Arbeiten laufen im Browser; NOVA und Tresor sind lokale Projekte mit Anleitung beziehungsweise Release.',
         'projects': [
@@ -82,8 +83,9 @@ direct_copy = {
     'en': {
         'title': 'Juri · Developer',
         'intro': 'I build local tools, web applications and interactive models. **HALVETH** connects this work to its source revisions and checks. Python · JavaScript · Windows · browser-local applications.',
-        'quick': '**Start here:** [HALVETH · Home](https://juri-halveth.github.io/en/) · [Project universe](https://juri-halveth.github.io/universum/) · [KORRIDOT · Timeline](https://juri-halveth.github.io/console-only/) · [Profile & collaboration](https://juri-halveth.github.io/en/profil/)',
+        'quick': '**Start here:** [HALVETH · Home](https://juri-halveth.github.io/en/) · [Project universe](https://juri-halveth.github.io/universum/) · [KORRIDOT · GG24 timeline](https://juri-halveth.github.io/console-only/?spur=gg24) · [Profile & collaboration](https://juri-halveth.github.io/en/profil/)',
         'network': '**[Search the public collection](https://juri-halveth.github.io/en/suche/)** · Projects, sources and connections with their respective observation timestamps.',
+        'examples': 'Explore functions and their tests',
         'heading': 'Four selected projects',
         'lead': 'Four selected entry points. The catalog of 18 public project and source entries dated 1 November 2026 is a historical selection. The network search lists the newly observed public repository collection with its own timestamp. The first two projects run in the browser; NOVA and Tresor are local projects with a guide or release.',
         'projects': [
@@ -99,8 +101,9 @@ direct_copy = {
     'ru': {
         'title': 'Juri · Разработчик',
         'intro': 'Я создаю локальные инструменты, веб-приложения и интерактивные модели. **HALVETH** связывает эти работы с версиями кода и проверками. Python · JavaScript · Windows · приложения, работающие локально в браузере.',
-        'quick': '**Начать здесь:** [HALVETH · Главная](https://juri-halveth.github.io/ru/) · [Вселенная проектов](https://juri-halveth.github.io/universum/) · [KORRIDOT · Временная шкала](https://juri-halveth.github.io/console-only/) · [Профиль и сотрудничество](https://juri-halveth.github.io/ru/profil/)',
+        'quick': '**Начать здесь:** [HALVETH · Главная](https://juri-halveth.github.io/ru/) · [Вселенная проектов](https://juri-halveth.github.io/universum/) · [KORRIDOT · Шкала GG24](https://juri-halveth.github.io/console-only/?spur=gg24) · [Профиль и сотрудничество](https://juri-halveth.github.io/ru/profil/)',
         'network': '**[Поиск по открытой коллекции](https://juri-halveth.github.io/ru/suche/)** · Проекты, источники и связи с датами их наблюдения.',
+        'examples': 'Посмотреть функции и проверяющие их тесты',
         'heading': 'Четыре избранные работы',
         'lead': 'Четыре избранных входа. Каталог 18 открытых записей о проектах и источниках от 01.11.2026 — датированная подборка. Сетевой поиск показывает открытые репозитории с собственной датой наблюдения. Первые две работы открываются в браузере; NOVA и Tresor — локальные проекты с инструкцией или выпуском.',
         'projects': [
@@ -127,7 +130,8 @@ for lang,t in copy.items():
     gateway=gateway_copy[lang]
     direct=direct_copy[lang]
     lines=['[Deutsch](README.md) · [English](README.en.md) · [Русский](README.ru.md)',
-           '',f"# {direct['title']}",'',direct['intro'],'',direct['quick'],'',direct['network'],'',
+           '',f"# {direct['title']}",'',direct['intro'],'',direct['quick'],'',
+           f"{direct['network']} [{direct['examples']}]({mapname}).",'',
            f"## {direct['heading']}",'',direct['lead'],'']
     lines.extend(f'- **{name}:** {purpose} [{action} ↗]({url})' for name,purpose,action,url in direct['projects'])
     lines.extend(['',direct['evidence'],'',f"## {direct['optional']}",'',

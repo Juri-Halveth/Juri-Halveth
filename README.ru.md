@@ -4,9 +4,9 @@
 
 Я создаю локальные инструменты, веб-приложения и интерактивные модели. **HALVETH** связывает эти работы с версиями кода и проверками. Python · JavaScript · Windows · приложения, работающие локально в браузере.
 
-**Начать здесь:** [HALVETH · Главная](https://juri-halveth.github.io/ru/) · [Вселенная проектов](https://juri-halveth.github.io/universum/) · [KORRIDOT · Временная шкала](https://juri-halveth.github.io/console-only/) · [Профиль и сотрудничество](https://juri-halveth.github.io/ru/profil/)
+**Начать здесь:** [HALVETH · Главная](https://juri-halveth.github.io/ru/) · [Вселенная проектов](https://juri-halveth.github.io/universum/) · [KORRIDOT · Шкала GG24](https://juri-halveth.github.io/console-only/?spur=gg24) · [Профиль и сотрудничество](https://juri-halveth.github.io/ru/profil/)
 
-**[Поиск по открытой коллекции](https://juri-halveth.github.io/ru/suche/)** · Проекты, источники и связи с датами их наблюдения.
+**[Поиск по открытой коллекции](https://juri-halveth.github.io/ru/suche/)** · Проекты, источники и связи с датами их наблюдения. [Посмотреть функции и проверяющие их тесты](TECHNICAL-MAP.ru.md).
 
 ## Четыре избранные работы
 

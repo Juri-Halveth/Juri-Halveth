@@ -1,6 +1,6 @@
 {
   "schema": "halveth.technical-interface-map.v1",
-  "reviewedAt": "2026-10-20",
+  "reviewedAt": "2026-11-30",
   "projectLead": "Juri",
   "development": "AI_ASSISTED",
   "title": {
@@ -14,9 +14,9 @@
     "ru": "Я разрабатываю и исследую интерфейсы между системами."
   },
   "introduction": {
-    "de": "Wähle ein technisches Gebiet und öffne direkt die zugehörige Funktion, Gegenprobe oder Builddefinition. Die Beispiele verbinden 6 ausgewählte öffentliche Repositories durch nachvollziehbare Arbeitsschritte.",
-    "en": "Choose a technical area and open its function, counterexample or build definition. These examples connect 6 selected public repositories through inspectable engineering work.",
-    "ru": "Выберите техническую область и откройте функцию, контрпример или определение сборки. Примеры связывают 6 выбранных публичных репозиториев через конкретную инженерную работу."
+    "de": "Hier kannst du [Textvarianten wiedergeben](#text-replay), [eine ältere Tresordatei mit Testdaten öffnen](#vault-compatibility) oder [vier GG24-Ereignisse erkunden](#gg24-timeline). Die drei Einstiege vom 30.11.2026 ergänzen die zwölf Arbeitsproben vom 20.10.2026. Insgesamt umfasst die Karte 7 ausgewählte öffentliche Repositories.",
+    "en": "You can [replay text variants](#text-replay), [open an older vault file with sample data](#vault-compatibility) or [explore four GG24 events](#gg24-timeline). These three examples, added on 30 November 2026, join the twelve work samples from 20 October 2026. The map covers 7 selected public repositories.",
+    "ru": "Здесь можно [воспроизвести историю вариантов текста](#text-replay), [открыть старое хранилище с тестовыми данными](#vault-compatibility) или [изучить четыре события GG24](#gg24-timeline). Эти три примера добавлены 30 ноября 2026 года к двенадцати примерам от 20 октября 2026 года. Карта охватывает 7 выбранных публичных репозиториев."
   },
   "scope": {
     "de": "Die Karte ordnet veröffentlichte Arbeitsproben nach Schnittstellen. Sie beschreibt den sichtbaren Implementierungsumfang und keine formale Qualifikation. Verbindungen sind fachliche Querverweise; eine gemeinsame Produktruntime wird daraus nicht abgeleitet.",
@@ -24,6 +24,14 @@
     "ru": "Карта группирует опубликованные примеры по интерфейсам и описывает видимый объём реализации, а не формальную квалификацию. Связи являются техническими перекрёстными ссылками, а не общей средой выполнения."
   },
   "areas": [
+    {
+      "id": "try-it",
+      "title": {
+        "de": "Zum Ausprobieren",
+        "en": "Try it yourself",
+        "ru": "Попробовать на практике"
+      }
+    },
     {
       "id": "interfaces",
       "title": {
@@ -74,6 +82,160 @@
     }
   ],
   "items": [
+    {
+      "id": "text-replay",
+      "area": "try-it",
+      "technologies": [
+        "JavaScript",
+        "JSON",
+        "Node.js"
+      ],
+      "title": {
+        "de": "SCARLET · Zwei Textfassungen wiedergeben",
+        "en": "SCARLET · Replay two versions of a text",
+        "ru": "SCARLET · Воспроизвести две версии текста"
+      },
+      "interface": {
+        "de": "Textvariante, Elternzustand und JSON-Export",
+        "en": "Text variant, parent state and JSON export",
+        "ru": "Вариант текста, исходное состояние и экспорт JSON"
+      },
+      "summary": {
+        "de": "[SCARLET öffnen](https://juri-halveth.github.io/halveth-scarlet/?lang=de#raum), „Entwurf A“ mit „Eigenen Keim setzen“ übernehmen und mit „Variante erzeugen“ daraus „Entwurf B“ ableiten. „Replay prüfen“ rekonstruiert das Protokoll aus den aufgezeichneten Schritten. „JSON mitnehmen“ exportiert das Protokoll.",
+        "en": "[Open SCARLET](https://juri-halveth.github.io/halveth-scarlet/?lang=en#raum), start with “Draft A” and derive “Draft B” as a variant. Replay the recorded steps and export the history as JSON.",
+        "ru": "[Откройте SCARLET](https://juri-halveth.github.io/halveth-scarlet/?lang=ru#raum), введите «Черновик А» и создайте из него вариант «Черновик Б». Воспроизведите записанные шаги и экспортируйте журнал в JSON."
+      },
+      "scope": {
+        "de": "Der Kerntest rekonstruiert das Textprotokoll und vergleicht den erneuten Export mit dem Original. Die sichtbare Zellbewegung hat einen eigenen Modellzustand.",
+        "en": "The core test reconstructs the text history and checks that a fresh export matches the original. The animated cells have their own model state.",
+        "ru": "Тест ядра восстанавливает журнал текста и сверяет повторный экспорт с исходным. Движение ячеек описывает отдельная модель."
+      },
+      "review": "STATIC_SOURCE_REVIEW",
+      "evidence": [
+        {
+          "role": "source",
+          "repository": "Juri-Halveth/halveth-scarlet",
+          "revision": "486ca23a741e76afcab8227f82a30857a8b78cd1",
+          "path": "forschung/weltkeimwerk/core.js",
+          "startLine": 150,
+          "endLine": 158,
+          "sha256": "2bff62e2514b6e1402d94e23eee8e61c07f484104a3867e5d51e4e322fd8a366",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/486ca23a741e76afcab8227f82a30857a8b78cd1/forschung/weltkeimwerk/core.js#L150-L158"
+        },
+        {
+          "role": "test",
+          "repository": "Juri-Halveth/halveth-scarlet",
+          "revision": "486ca23a741e76afcab8227f82a30857a8b78cd1",
+          "path": "tests/gstar-core.test.cjs",
+          "startLine": 236,
+          "endLine": 247,
+          "sha256": "f52f25dc79b447a11ba87de1fa71c514c64b4fae8e74decb38c4591b7ecf665c",
+          "url": "https://github.com/Juri-Halveth/halveth-scarlet/blob/486ca23a741e76afcab8227f82a30857a8b78cd1/tests/gstar-core.test.cjs#L236-L247"
+        }
+      ]
+    },
+    {
+      "id": "vault-compatibility",
+      "area": "try-it",
+      "technologies": [
+        "Python",
+        "pytest"
+      ],
+      "title": {
+        "de": "Tresor · Einen Eintrag im älteren Datenformat öffnen",
+        "en": "Tresor · Open an entry from the older data format",
+        "ru": "Tresor · Открыть запись в прежнем формате"
+      },
+      "interface": {
+        "de": "Verschlüsselte Datei und aktueller Leser",
+        "en": "Encrypted file and current reader",
+        "ru": "Зашифрованный файл и текущая версия программы"
+      },
+      "summary": {
+        "de": "Nach der [Entwicklungsinstallation](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/README.md#L55-L63) im Repository `python -m pytest tests/test_vault.py -k old_vault_without_focus` ausführen. Der Test schreibt eine verschlüsselte Beispieldatei mit einem Eintrag und öffnet sie in einer neuen Sitzung.",
+        "en": "Follow the [development setup](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/README.md#L55-L63), then run `python -m pytest tests/test_vault.py -k old_vault_without_focus` in the repository. The test writes an encrypted sample file containing one entry and opens it in a new session.",
+        "ru": "После [установки для разработки](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/README.md#L55-L63) выполните в репозитории `python -m pytest tests/test_vault.py -k old_vault_without_focus`. Тест записывает зашифрованный файл с одной пробной записью и открывает его в новом сеансе."
+      },
+      "scope": {
+        "de": "Die Datei bildet das frühere Format ohne Feld `focus` nach. Der Test erwartet einen geladenen Eintrag und einen leeren Fokusbereich.",
+        "en": "The fixture reproduces the older format without a `focus` field. The test expects one loaded entry and an empty focus section.",
+        "ru": "Тестовый файл воспроизводит прежний формат без поля `focus`. Тест ожидает одну загруженную запись и пустой раздел фокуса."
+      },
+      "review": "STATIC_SOURCE_REVIEW",
+      "evidence": [
+        {
+          "role": "source",
+          "repository": "Juri-Halveth/halveth-tresor",
+          "revision": "ecc5e344ed4da8ec66f48f91e08665da1035fd66",
+          "path": "src/tresor/vault.py",
+          "startLine": 270,
+          "endLine": 285,
+          "sha256": "714aacd947ebcbfc8f449a9f56622476ed62778b52de3570a1a5ca10b53070c9",
+          "url": "https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/src/tresor/vault.py#L270-L285"
+        },
+        {
+          "role": "test",
+          "repository": "Juri-Halveth/halveth-tresor",
+          "revision": "ecc5e344ed4da8ec66f48f91e08665da1035fd66",
+          "path": "tests/test_vault.py",
+          "startLine": 396,
+          "endLine": 410,
+          "sha256": "f2f810049654d19c89003b33726cce779ccdfc682ccf1dba9c26abdd64113b27",
+          "url": "https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/tests/test_vault.py#L396-L410"
+        }
+      ]
+    },
+    {
+      "id": "gg24-timeline",
+      "area": "try-it",
+      "technologies": [
+        "JavaScript",
+        "Node.js"
+      ],
+      "title": {
+        "de": "KORRIDOT · Vier GG24-Ereignisse erkunden",
+        "en": "KORRIDOT · Explore four GG24 events",
+        "ru": "KORRIDOT · Изучить четыре события GG24"
+      },
+      "interface": {
+        "de": "Zeitspur, Ereignisauswahl und öffentliche Quellen",
+        "en": "Timeline, event selection and public sources",
+        "ru": "Шкала времени, выбор события и открытые источники"
+      },
+      "summary": {
+        "de": "Die [GG24-Zeitspur öffnen](https://juri-halveth.github.io/console-only/?spur=gg24). Die Liste enthält einen Antrag, zwei Berichte und eine Ausschüttung. „Zwischenbericht · Dezember 2025“ anklicken. Die Detailansicht zeigt das Veröffentlichungsdatum, den Zahlenstand und den Link zum Originalbericht.",
+        "en": "[Open the GG24 timeline](https://juri-halveth.github.io/console-only/?spur=gg24). It lists an application, two reports and a transfer. Select “Zwischenbericht · Dezember 2025” to see its publication date, the date its figures refer to and a link to the original report.",
+        "ru": "[Откройте шкалу GG24](https://juri-halveth.github.io/console-only/?spur=gg24). В списке есть заявка, два отчёта и перевод средств. Нажмите «Zwischenbericht · Dezember 2025», чтобы посмотреть дату публикации, дату, к которой относятся цифры, и ссылку на исходный отчёт."
+      },
+      "scope": {
+        "de": "Der Node-Test prüft die vier hinterlegten Ereignisdaten, ihre Reihenfolge und ausgewählte Angaben aus den Berichten und Transaktionsbelegen. Die Browseransicht lädt die veröffentlichte Datendatei.",
+        "en": "The Node test checks the four stored event dates, their order and selected report and transaction fields. The browser loads the published data file.",
+        "ru": "Тест Node проверяет даты и порядок четырёх записанных событий, а также отдельные поля отчётов и транзакций. Браузер загружает опубликованный файл данных."
+      },
+      "review": "STATIC_SOURCE_REVIEW",
+      "evidence": [
+        {
+          "role": "source",
+          "repository": "Juri-Halveth/console-only",
+          "revision": "88ba432fbad5149d9e82584b3ece30e1ca8222a2",
+          "path": "docs/preview.js",
+          "startLine": 2075,
+          "endLine": 2089,
+          "sha256": "154142bd8b3f7db56b641c9cde13105c39f49745016c9377adcb50691fba193a",
+          "url": "https://github.com/Juri-Halveth/console-only/blob/88ba432fbad5149d9e82584b3ece30e1ca8222a2/docs/preview.js#L2075-L2089"
+        },
+        {
+          "role": "test",
+          "repository": "Juri-Halveth/console-only",
+          "revision": "88ba432fbad5149d9e82584b3ece30e1ca8222a2",
+          "path": "tests/gg24-funding.test.mjs",
+          "startLine": 4,
+          "endLine": 12,
+          "sha256": "59f9d61b1f5eeabf2e7870f27001b7661d6f7e7fb18747210365769d204953b7",
+          "url": "https://github.com/Juri-Halveth/console-only/blob/88ba432fbad5149d9e82584b3ece30e1ca8222a2/tests/gg24-funding.test.mjs#L4-L12"
+        }
+      ]
+    },
     {
       "id": "browser-motion",
       "area": "interfaces",
@@ -771,10 +933,10 @@
   ],
   "projectName": "HALVETH",
   "counts": {
-    "areas": 6,
-    "samples": 12,
+    "areas": 7,
+    "samples": 15,
     "connections": 4,
-    "repositories": 6,
-    "sourceFiles": 24
+    "repositories": 7,
+    "sourceFiles": 30
   }
 }

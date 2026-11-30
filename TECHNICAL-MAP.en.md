@@ -4,10 +4,11 @@
 
 **I build and investigate the boundaries between systems.**
 
-Choose a technical area and open its function, counterexample or build definition. These examples connect 6 selected public repositories through inspectable engineering work.
+You can [replay text variants](#text-replay), [open an older vault file with sample data](#vault-compatibility) or [explore four GG24 events](#gg24-timeline). These three examples, added on 30 November 2026, join the twelve work samples from 20 October 2026. The map covers 7 selected public repositories.
 
-Source review: 2026-10-20 · 6 / 12
+Source review: 2026-11-30 · 7 / 15
 
+- [Try it yourself](#try-it)
 - [Interfaces & local applications](#interfaces)
 - [Decisions & state](#state)
 - [Security logic & counterexamples](#security)
@@ -33,6 +34,57 @@ Source review: 2026-10-20 · 6 / 12
 **Represent time and observation limits**
 
 [Bind animation to visibility and user preferences](#browser-motion) · [Measure image changes within a declared region](#pixel-comparison) · [Check a graphics model against a counterexample](#optics-counterexample)
+
+<a id="try-it"></a>
+## Try it yourself
+
+<a id="text-replay"></a>
+### SCARLET · Replay two versions of a text
+
+**Text variant, parent state and JSON export**
+
+JavaScript · JSON · Node.js
+
+[Open SCARLET](https://juri-halveth.github.io/halveth-scarlet/?lang=en#raum), start with “Draft A” and derive “Draft B” as a variant. Replay the recorded steps and export the history as JSON.
+
+**Review scope:** The core test reconstructs the text history and checks that a fresh export matches the original. The animated cells have their own model state.
+
+**Source and counterexample**
+
+- Implementation — [Juri-Halveth/halveth-scarlet/forschung/weltkeimwerk/core.js:150](https://github.com/Juri-Halveth/halveth-scarlet/blob/486ca23a741e76afcab8227f82a30857a8b78cd1/forschung/weltkeimwerk/core.js#L150-L158) · `486ca23`
+- Counterexample — [Juri-Halveth/halveth-scarlet/tests/gstar-core.test.cjs:236](https://github.com/Juri-Halveth/halveth-scarlet/blob/486ca23a741e76afcab8227f82a30857a8b78cd1/tests/gstar-core.test.cjs#L236-L247) · `486ca23`
+
+<a id="vault-compatibility"></a>
+### Tresor · Open an entry from the older data format
+
+**Encrypted file and current reader**
+
+Python · pytest
+
+Follow the [development setup](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/README.md#L55-L63), then run `python -m pytest tests/test_vault.py -k old_vault_without_focus` in the repository. The test writes an encrypted sample file containing one entry and opens it in a new session.
+
+**Review scope:** The fixture reproduces the older format without a `focus` field. The test expects one loaded entry and an empty focus section.
+
+**Source and counterexample**
+
+- Implementation — [Juri-Halveth/halveth-tresor/src/tresor/vault.py:270](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/src/tresor/vault.py#L270-L285) · `ecc5e34`
+- Counterexample — [Juri-Halveth/halveth-tresor/tests/test_vault.py:396](https://github.com/Juri-Halveth/halveth-tresor/blob/ecc5e344ed4da8ec66f48f91e08665da1035fd66/tests/test_vault.py#L396-L410) · `ecc5e34`
+
+<a id="gg24-timeline"></a>
+### KORRIDOT · Explore four GG24 events
+
+**Timeline, event selection and public sources**
+
+JavaScript · Node.js
+
+[Open the GG24 timeline](https://juri-halveth.github.io/console-only/?spur=gg24). It lists an application, two reports and a transfer. Select “Zwischenbericht · Dezember 2025” to see its publication date, the date its figures refer to and a link to the original report.
+
+**Review scope:** The Node test checks the four stored event dates, their order and selected report and transaction fields. The browser loads the published data file.
+
+**Source and counterexample**
+
+- Implementation — [Juri-Halveth/console-only/docs/preview.js:2075](https://github.com/Juri-Halveth/console-only/blob/88ba432fbad5149d9e82584b3ece30e1ca8222a2/docs/preview.js#L2075-L2089) · `88ba432`
+- Counterexample — [Juri-Halveth/console-only/tests/gg24-funding.test.mjs:4](https://github.com/Juri-Halveth/console-only/blob/88ba432fbad5149d9e82584b3ece30e1ca8222a2/tests/gg24-funding.test.mjs#L4-L12) · `88ba432`
 
 <a id="interfaces"></a>
 ## Interfaces & local applications
