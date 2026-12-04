@@ -38,3 +38,9 @@ version terms. Earlier effective permissions remain intact.
 For a separately agreed commercial implementation, support or rights request,
 identify the exact work, revision and intended use at **security@halveth.de**.
 Access, download, a fork, a link or silence creates no payment obligation.
+
+## Statische Projektkarten · 4. Dezember 2026
+
+Die zwölf Dateien `assets/profile-*.svg` zeigen Korridot, Forschungslabor, Nova und Lernstudio in Deutsch, Englisch und Russisch. Symbole, Beschreibungen und Technikangaben entstehen aus `data/profile-copy.json` durch `scripts/build_scene_profile.py`. Die Bilder enthalten keine Skripte oder externen Ressourcen. Sie sind Navigationsgrafiken, keine Produktaufnahmen und keine Zertifizierungen.
+
+Die angegebenen Sprachen beziehen sich auf die verlinkten Arbeitsbestände. Die Karten unterscheiden Browserangebote und lokale Werkzeuge. Die frühere Vier-Bereiche-Fassung wird durch diese konkreten Projekte ersetzt. Die oben dokumentierten historischen Aufnahmen und ihre Herkunft bleiben unverändert erhalten. Die Rechte der verlinkten Projekte richten sich weiter nach deren eigenen Lizenz- und Herkunftsdokumenten.

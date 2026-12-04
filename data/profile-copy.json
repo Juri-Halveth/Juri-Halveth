@@ -1,0 +1,311 @@
+{
+  "schema": "halveth.profile-projects.v2",
+  "observed": "2026-12-04",
+  "cards": [
+    {
+      "id": "korridot",
+      "title": "Korridot",
+      "url": "https://juri-halveth.github.io/console-only/",
+      "code": "https://github.com/Juri-Halveth/console-only",
+      "check": "https://github.com/Juri-Halveth/console-only/tree/main/tests",
+      "tech": [
+        "Bash",
+        "Python",
+        "JavaScript"
+      ],
+      "accent": "#C8AEFF"
+    },
+    {
+      "id": "research",
+      "title": "Forschungslabor",
+      "url": "https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment",
+      "code": "https://github.com/Juri-Halveth/halveth-forschungslabor",
+      "check": "https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/branches/encounter-systems/model.test.mjs",
+      "tech": [
+        "JavaScript",
+        "Python"
+      ],
+      "accent": "#89DEC7"
+    },
+    {
+      "id": "nova",
+      "title": "Nova",
+      "url": "https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen",
+      "code": "https://github.com/Juri-Halveth/lucinet-seedspace",
+      "check": "https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests",
+      "tech": [
+        "Python 3.11+",
+        "CLI"
+      ],
+      "accent": "#9AC9FF"
+    },
+    {
+      "id": "learning",
+      "title": "Lernstudio",
+      "url": "https://gratis-lernen.de/#home",
+      "code": "https://github.com/Juri-Halveth/lernstudio",
+      "check": "https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen",
+      "tech": [
+        "JavaScript",
+        "HTML / CSS"
+      ],
+      "accent": "#F1CE8F"
+    }
+  ],
+  "experiments": [
+    {
+      "id": "field",
+      "symbol": "↔",
+      "url": "https://juri-halveth.github.io/halveth-field-difference-lab/",
+      "code": "https://github.com/Juri-Halveth/halveth-field-difference-lab",
+      "check": "https://github.com/Juri-Halveth/halveth-field-difference-lab/blob/main/physics.test.mjs"
+    },
+    {
+      "id": "state",
+      "symbol": "◇",
+      "url": "https://juri-halveth.github.io/halveth-scarlet/",
+      "code": "https://github.com/Juri-Halveth/halveth-scarlet",
+      "check": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md"
+    },
+    {
+      "id": "station",
+      "symbol": "⌁",
+      "url": "https://lucineta.de/quantus/",
+      "code": "https://lucineta.de/quantus/lucineta-blockraum-source.zip",
+      "check": "https://lucineta.de/quantus/blockraum-SHA256SUMS.txt"
+    }
+  ],
+  "languages": {
+    "de": {
+      "tagline": "Code · Modelle · Experimente",
+      "heading": "Direkt ausprobieren",
+      "more": "Experimente und Belege",
+      "site": "Website",
+      "legal": "Impressum",
+      "sources": "Quellen und Rechte",
+      "code": "Code",
+      "test": "Tests",
+      "check": "Prüfung",
+      "open": "Öffnen",
+      "purpose": "Was du damit machst",
+      "links": "Quellen",
+      "prefix": "",
+      "cards": [
+        {
+          "id": "korridot",
+          "title": "Korridot",
+          "description": [
+            "Softwareläufe aufzeichnen.",
+            "Ereignisse räumlich erkunden."
+          ],
+          "mode": "Browser + lokal",
+          "logic": "Ereignisse · Zustände"
+        },
+        {
+          "id": "research",
+          "title": "Forschungslabor",
+          "description": [
+            "Systeme und Regeln ausprobieren.",
+            "Annahmen mit Gegenproben prüfen."
+          ],
+          "mode": "Browser + Code",
+          "logic": "Regeln · Gegenproben"
+        },
+        {
+          "id": "nova",
+          "title": "Nova",
+          "description": [
+            "Quellen wiederfinden.",
+            "Korrekturen und Arbeit fortsetzen."
+          ],
+          "mode": "Lokales Werkzeug",
+          "logic": "Quellen · Revisionen"
+        },
+        {
+          "id": "learning",
+          "title": "Lernstudio",
+          "description": [
+            "Digitale Grundlagen entdecken.",
+            "Programmieren praktisch lernen."
+          ],
+          "mode": "Im Browser",
+          "logic": "Lektionen · Übungen"
+        }
+      ],
+      "experiments": [
+        {
+          "id": "field",
+          "name": "Field Difference Lab",
+          "purpose": "Gleicher Start, andere Regel: Bewegungen vergleichen.",
+          "label": "Modelltests"
+        },
+        {
+          "id": "state",
+          "name": "Zustandsraum",
+          "purpose": "Textvarianten bilden, zurückspielen und als JSON mitnehmen.",
+          "label": "Funktionen"
+        },
+        {
+          "id": "station",
+          "name": "Lucineta-Station",
+          "purpose": "Node-Status lesen und Quantus-Blöcke erkunden.",
+          "label": "Prüfsummen"
+        }
+      ]
+    },
+    "en": {
+      "tagline": "Code · Models · Experiments",
+      "heading": "Try the work",
+      "more": "Experiments and evidence",
+      "site": "Website",
+      "legal": "Legal notice",
+      "sources": "Sources and rights",
+      "code": "Code",
+      "test": "Tests",
+      "check": "Review",
+      "open": "Open",
+      "purpose": "What you can do",
+      "links": "Sources",
+      "prefix": "en/",
+      "cards": [
+        {
+          "id": "korridot",
+          "title": "Korridot",
+          "description": [
+            "Record software runs.",
+            "Explore events in space."
+          ],
+          "mode": "Browser + local",
+          "logic": "Events · States"
+        },
+        {
+          "id": "research",
+          "title": "Research lab",
+          "description": [
+            "Try systems and rules.",
+            "Challenge assumptions with tests."
+          ],
+          "mode": "Browser + code",
+          "logic": "Rules · Counterchecks"
+        },
+        {
+          "id": "nova",
+          "title": "Nova",
+          "description": [
+            "Find sources again.",
+            "Keep corrections and continue work."
+          ],
+          "mode": "Local tool",
+          "logic": "Sources · Revisions"
+        },
+        {
+          "id": "learning",
+          "title": "Learning studio",
+          "description": [
+            "Explore digital fundamentals.",
+            "Learn programming by doing."
+          ],
+          "mode": "In your browser",
+          "logic": "Lessons · Exercises"
+        }
+      ],
+      "experiments": [
+        {
+          "id": "field",
+          "name": "Field Difference Lab",
+          "purpose": "Same start, different rule: compare motion.",
+          "label": "Model tests"
+        },
+        {
+          "id": "state",
+          "name": "State space",
+          "purpose": "Create text variants, replay states and export JSON.",
+          "label": "Functions"
+        },
+        {
+          "id": "station",
+          "name": "Lucineta station",
+          "purpose": "Read node status and explore Quantus blocks.",
+          "label": "Checksums"
+        }
+      ]
+    },
+    "ru": {
+      "tagline": "Код · Модели · Эксперименты",
+      "heading": "Попробовать",
+      "more": "Эксперименты и проверки",
+      "site": "Сайт",
+      "legal": "Правовая информация",
+      "sources": "Источники и права",
+      "code": "Код",
+      "test": "Тесты",
+      "check": "Проверка",
+      "open": "Открыть",
+      "purpose": "Что можно сделать",
+      "links": "Источники",
+      "prefix": "ru/",
+      "cards": [
+        {
+          "id": "korridot",
+          "title": "Korridot",
+          "description": [
+            "Записывать работу программ.",
+            "Исследовать события в пространстве."
+          ],
+          "mode": "Браузер + локально",
+          "logic": "События · Состояния"
+        },
+        {
+          "id": "research",
+          "title": "Лаборатория",
+          "description": [
+            "Пробовать системы и правила.",
+            "Проверять допущения примерами."
+          ],
+          "mode": "Браузер + код",
+          "logic": "Правила · Контрпримеры"
+        },
+        {
+          "id": "nova",
+          "title": "Nova",
+          "description": [
+            "Снова находить источники.",
+            "Сохранять исправления и продолжать."
+          ],
+          "mode": "Локальный инструмент",
+          "logic": "Источники · Версии"
+        },
+        {
+          "id": "learning",
+          "title": "Учебная студия",
+          "description": [
+            "Изучать цифровые основы.",
+            "Учиться программировать на практике."
+          ],
+          "mode": "В браузере",
+          "logic": "Уроки · Упражнения"
+        }
+      ],
+      "experiments": [
+        {
+          "id": "field",
+          "name": "Field Difference Lab",
+          "purpose": "Один старт, другое правило: сравнить движение.",
+          "label": "Тесты модели"
+        },
+        {
+          "id": "state",
+          "name": "Пространство состояний",
+          "purpose": "Создавать варианты текста, повторять состояния, выгружать JSON.",
+          "label": "Функции"
+        },
+        {
+          "id": "station",
+          "name": "Станция Lucineta",
+          "purpose": "Читать статус узлов и исследовать блоки Quantus.",
+          "label": "Контрольные суммы"
+        }
+      ]
+    }
+  }
+}

@@ -1,81 +1,21 @@
 [Deutsch](README.md) · [English](README.en.md) · [Русский](README.ru.md)
 
-# Juri · Разработчик
+# Halveth
 
-Я создаю локальные инструменты, веб-приложения и интерактивные модели. **HALVETH** связывает эти работы с версиями кода и проверками. Python · JavaScript · Windows · приложения, работающие локально в браузере.
+Код · Модели · Эксперименты
 
-**Начать здесь:** [HALVETH · Главная](https://juri-halveth.github.io/ru/) · [Вселенная проектов](https://juri-halveth.github.io/universum/) · [KORRIDOT · Шкала GG24](https://juri-halveth.github.io/console-only/?spur=gg24) · [Профиль и сотрудничество](https://juri-halveth.github.io/ru/profil/)
+## Попробовать
 
-**[Поиск по открытой коллекции](https://juri-halveth.github.io/ru/suche/)** · Проекты, источники и связи с датами их наблюдения. [Посмотреть функции и проверяющие их тесты](TECHNICAL-MAP.ru.md).
-
-## Четыре избранные работы
-
-Четыре избранных входа. Каталог 18 открытых записей о проектах и источниках от 01.11.2026 — датированная подборка. Сетевой поиск показывает открытые репозитории с собственной датой наблюдения. Первые две работы открываются в браузере; NOVA и Tresor — локальные проекты с инструкцией или выпуском.
-
-- **Mein Lernportal:** Цифровые навыки и программирование без обязательного аккаунта. [Открыть урок напрямую ↗](https://juri-halveth.github.io/mein-lernportal/)
-- **Field Difference Lab:** Сравнить движения при одинаковом начальном состоянии и двух правилах модели. [Открыть модель напрямую ↗](https://juri-halveth.github.io/halveth-field-difference-lab/)
-- **NOVA:** Находить заметки и код, сохранять исправления и продолжать работу. [Руководство и офлайн-демо ↗](https://github.com/Juri-Halveth/lucinet-seedspace)
-- **Tresor:** Локально управлять учётными данными Windows. [Выпуск и инструкция ↗](https://github.com/Juri-Halveth/halveth-tresor)
-
-[Два проверенных примера](https://juri-halveth.github.io/ru/belege/) показывают исходные данные, результат и контрпроверку.
-
-## Вселенная проектов · Starship Lab
-
-[![Геометрическая звёздная сеть HALVETH с шестью тематическими разделами.](assets/starship-gateway.svg)](https://juri-halveth.github.io/universum/)
-
-[Вселенную проектов](https://juri-halveth.github.io/universum/) можно исследовать в пространстве или через список проектов. Снимок исходного каталога по ссылке ниже сохраняет подборку 18 открытых входов к проектам и источникам от 01.11.2026. Сетевой поиск дополняет её открытой коллекцией на указанную дату наблюдения. Проект может относиться к нескольким темам; каждая карточка появляется один раз.
-
-| Раздел | Что можно исследовать |
+| [![Korridot — Записывать работу программ. Исследовать события в пространстве. Bash, Python, JavaScript](assets/profile-korridot.ru.svg)](https://juri-halveth.github.io/console-only/)<br>[Код](https://github.com/Juri-Halveth/console-only) · [Тесты](https://github.com/Juri-Halveth/console-only/tree/main/tests) | [![Лаборатория — Пробовать системы и правила. Проверять допущения примерами. JavaScript, Python](assets/profile-research.ru.svg)](https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment)<br>[Код](https://github.com/Juri-Halveth/halveth-forschungslabor) · [Тесты](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/branches/encounter-systems/model.test.mjs) |
 | --- | --- |
-| **Программы и инструменты** | Локальные приложения, инструменты разработки и рабочие процессы. |
-| **Безопасность и доказательства** | Доступные для проверки источники, контрпроверки и модели безопасности. |
-| **Модели и визуализация** | Перспективы, состояния, время и различия. |
-| **Миры и взаимодействие** | Интерактивные сцены и миры с явными правилами. |
-| **Обучение и знания** | Цифровые основы, упражнения и учебные маршруты. |
-| **Общество и источники** | Открытое исследование и отдельно обозначенные предложения реформ. |
+| [![Nova — Снова находить источники. Сохранять исправления и продолжать. Python 3.11+, CLI](assets/profile-nova.ru.svg)](https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen)<br>[Код](https://github.com/Juri-Halveth/lucinet-seedspace) · [Тесты](https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests) | [![Учебная студия — Изучать цифровые основы. Учиться программировать на практике. JavaScript, HTML / CSS](assets/profile-learning.ru.svg)](https://gratis-lernen.de/#home)<br>[Код](https://github.com/Juri-Halveth/lernstudio) · [Проверка](https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen) |
 
-[Снимок каталога и привязка к источникам · 01.11.2026](https://github.com/Juri-Halveth/Juri-Halveth.github.io/blob/b7589d82ed4a50fb0507055840376a27c2cc6145/universum/data/catalog.js)
+## Эксперименты и проверки
 
-## Работа с состояниями, временем и вариантами
+| | Что можно сделать | Источники |
+| --- | --- | --- |
+| ↔ [Field Difference Lab](https://juri-halveth.github.io/halveth-field-difference-lab/) | Один старт, другое правило: сравнить движение. | [Код](https://github.com/Juri-Halveth/halveth-field-difference-lab) · [Тесты модели](https://github.com/Juri-Halveth/halveth-field-difference-lab/blob/main/physics.test.mjs) |
+| ◇ [Пространство состояний](https://juri-halveth.github.io/halveth-scarlet/) | Создавать варианты текста, повторять состояния, выгружать JSON. | [Код](https://github.com/Juri-Halveth/halveth-scarlet) · [Функции](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md) |
+| ⌁ [Станция Lucineta](https://lucineta.de/quantus/) | Читать статус узлов и исследовать блоки Quantus. | [Код](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Контрольные суммы](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt) |
 
-[![Световое поле с текстовым зерном, управлением временем и вариантами состояния.](assets/scene-state-space.webp)](https://juri-halveth.github.io/halveth-scarlet/?lang=ru)
-
-**Состояния, время и варианты**
-
-Задайте текст, создайте вариант, наблюдайте состояния и сохраните результат в JSON. Световые тела показывают развитие локальной модели. Для интерактивных объяснений, сравнения вариантов и отслеживаемых последовательностей состояний.
-
-[Попробовать самому ↗](https://juri-halveth.github.io/halveth-scarlet/?lang=ru)
-
-JavaScript работает локально в браузере. Текстовые состояния и движение клеток по правилам — отдельные модели.
-
-Другие пространства этого браузерного приложения: [1001 / Созвездие · 68 сущностей](https://juri-halveth.github.io/halveth-scarlet/entities/) · [Волна · 68 форм](https://juri-halveth.github.io/halveth-scarlet/entities/?view=chain#scarlet). [Источник проекта · c36150b](https://github.com/Juri-Halveth/halveth-scarlet/blob/c36150b55fe9ed4207f185d7092b3184c353df93/README.md#L47-L66).
-
-## Различать изображение и пространство
-
-[![Слева одно общее положение на изображении; справа четыре точки на разной глубине.](assets/scene-endeck.webp)](https://juri-halveth.github.io/halveth-forschungslabor/endeck/)
-
-**Различать изображение и пространство**
-
-Четыре точки, два вида: проекция скрывает разные положения в пространстве. Время и контрпримеры доступны. Для отладки камер, обучения и понятного сравнения моделей.
-
-[Попробовать самому ↗](https://juri-halveth.github.io/halveth-forschungslabor/endeck/)
-
-Геометрическая модель, не измерение неизвестных реальных процессов.
-
-## Мой практический вклад
-
-Браузерные интерфейсы, локальные инструменты Python, контрпримеры и воспроизводимые сборки. Карта интерфейсов ведёт от этих навыков к функциям, тестам и версиям кода.
-
-[**Технические примеры во взаимосвязи**](TECHNICAL-MAP.ru.md) · [Избранные проекты](https://juri-halveth.github.io/ru/arbeiten/#repositories)
-
-## Сотрудничество
-
-Я создаю интерактивные прототипы, технические объяснения и локальные инструменты. Для совместной работы согласуем конкретную цель, объём и проверяемые критерии приёмки.
-
-**[juri@halveth.de](mailto:juri@halveth.de)** · Security: [security@halveth.de](mailto:security@halveth.de)
-
----
-
-Руководство, направление и подбор: Juri / HALVETH. Разработка с помощью ИИ. Снимки показывают реальные состояния браузера.
-
-[Происхождение и обработка снимков](ASSET-NOTICES.md) · [HALVETH](https://juri-halveth.github.io/ru/)
+[Сайт](https://juri-halveth.github.io/ru/) · [Правовая информация](https://halveth.de/impressum.html) · [Источники и права](ASSET-NOTICES.md)

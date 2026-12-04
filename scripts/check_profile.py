@@ -3,24 +3,30 @@ from pathlib import Path
 import hashlib
 import json
 import re
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 ENTRIES = ('README.md', 'README.en.md', 'README.ru.md')
 SCENE_IMAGES = {'scarlet': 'assets/scene-state-space.webp', 'endeck': 'assets/scene-endeck.webp'}
 GATEWAY_IMAGE = 'assets/starship-gateway.svg'
 GATEWAY_SHA256 = '16b71c47e054f3776dfdc8509f867b1f1a1ac686170e47f14c193206b86b038c'
-ENTITY_ROOM_BASE = 'https://juri-halveth.github.io/halveth-scarlet/entities/'
-ENTITY_ROOM_SOURCE = 'https://github.com/Juri-Halveth/halveth-scarlet/blob/c36150b55fe9ed4207f185d7092b3184c353df93/README.md#L47-L66'
-GATEWAY_LABELS = {
-    'README.md': ('Software & Werkzeuge', 'Sicherheit & Belege', 'Modelle & Visualisierung', 'Welten & Interaktion', 'Lernen & Wissen', 'Gesellschaft & Quellen'),
-    'README.en.md': ('Software & tools', 'Security & evidence', 'Models & visualization', 'Worlds & interaction', 'Learning & knowledge', 'Society & sources'),
-    'README.ru.md': ('Программы и инструменты', 'Безопасность и доказательства', 'Модели и визуализация', 'Миры и взаимодействие', 'Обучение и знания', 'Общество и источники'),
+PRIMARY_ENTRIES = {
+    'README.md': 'https://juri-halveth.github.io/',
+    'README.en.md': 'https://juri-halveth.github.io/en/',
+    'README.ru.md': 'https://juri-halveth.github.io/ru/',
 }
-PUBLIC_LABELS = {
-    'README.md': ('Zwei überprüfte Fallstudien', 'Ausgewählte Projekte'),
-    'README.en.md': ('Two verified case studies', 'Selected projects'),
-    'README.ru.md': ('Два проверенных примера', 'Избранные проекты'),
-}
+CARD_IDS = ('korridot', 'research', 'nova', 'learning')
+CARD_ROUTES = (
+    'https://juri-halveth.github.io/console-only/',
+    'https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment',
+    'https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen',
+    'https://gratis-lernen.de/#home',
+)
+EXPERIMENT_ROUTES = (
+    'https://juri-halveth.github.io/halveth-field-difference-lab/',
+    'https://juri-halveth.github.io/halveth-scarlet/',
+    'https://lucineta.de/quantus/',
+)
 RETIRED_PRESENTATION = re.compile(
     r'\b(?:unreal|ashbound|astralis|morrowind|realms|halvethrealms|games?|spiel\w*|игр\w*)\b',
     re.I,
@@ -52,8 +58,6 @@ def check_profile(root=ROOT):
     gateway = root / GATEWAY_IMAGE
     if not gateway.is_file() or hashlib.sha256(gateway.read_bytes()).hexdigest() != GATEWAY_SHA256:
         raise ValueError('Missing or changed Starship gateway image')
-    order = catalog['presentationOrder']
-    expected = [next(scene['image'].lstrip('/') for scene in scenes if scene['id'] == item) for item in order]
     for scene in scenes:
         name = scene['image'].lstrip('/')
         expected_image = SCENE_IMAGES[scene['id']]
@@ -71,6 +75,9 @@ def check_profile(root=ROOT):
     for path in sorted({*root.glob('*.md'), *root.glob('data/*.json'), *root.glob('assets/*.svg')}):
         reject_retired_presentation(path.read_text(encoding='utf-8'), path.name)
     for name in ENTRIES:
+        if not (root / name).is_file():
+            raise ValueError(f'Missing profile entry: {name}')
+    for name in ENTRIES:
         path = root / name
         if not path.is_file():
             raise ValueError(f'Missing profile entry: {name}')
@@ -80,26 +87,37 @@ def check_profile(root=ROOT):
             raise ValueError(f'Functional public labels required in {name}')
         if re.search(r'CLAIMED|CISSP|ISTQB|OSCE|open-research-branches|xai-40m', text, re.I):
             raise ValueError(f'Unsupported public claim in {name}')
-        for required in ('halveth-forschungslabor', 'security@halveth.de', 'TECHNICAL-MAP',
-                         'assets/starship-gateway.svg', 'https://juri-halveth.github.io/universum/',
-                         '18', *GATEWAY_LABELS[name], *PUBLIC_LABELS[name]):
+        if text.count('# Halveth') != 1 or re.search(r'\b(?:Juri|Юри|HALVETH)\b', visible_text):
+            raise ValueError(f'One Halveth heading without a personal name required in {name}')
+        lang = {'README.md': 'de', 'README.en.md': 'en', 'README.ru.md': 'ru'}[name]
+        cards = re.findall(r'\[!\[([^\]]+)\]\((assets/profile-[^)]*\.svg)\)\]\((https://[^)]+)\)', text)
+        expected_images = [f'assets/profile-{card}.{lang}.svg' for card in CARD_IDS]
+        expected_urls = list(CARD_ROUTES)
+        if [image for _, image, _ in cards] != expected_images or [url for _, _, url in cards] != expected_urls:
+            raise ValueError(f'Four reviewed project routes required in {name}')
+        for alt, image, _ in cards:
+            if not alt.strip():
+                raise ValueError(f'Accessible card description required in {name}')
+            image_path = root / image
+            if not image_path.is_file():
+                raise ValueError(f'Missing profile card in {name}')
+            svg = ET.fromstring(image_path.read_text(encoding='utf-8'))
+            for element in svg.iter():
+                if element.tag.rsplit('}', 1)[-1] in ('script', 'foreignObject'):
+                    raise ValueError(f'Active profile card content in {name}')
+                if any(key.lower().startswith('on') or key.rsplit('}', 1)[-1] in ('href', 'src') for key in element.attrib):
+                    raise ValueError(f'External or active profile card reference in {name}')
+        for required in (*EXPERIMENT_ROUTES, 'https://halveth.de/impressum.html', 'ASSET-NOTICES.md'):
             if required not in text:
                 raise ValueError(f'Missing {required} in {name}')
-        if not re.search(r'\[!\[[^\]]+\]\(assets/starship-gateway\.svg\)\]\(https://juri-halveth\.github\.io/universum/\)', text):
-            raise ValueError(f'Gateway image must open the interactive Starship Lab in {name}')
-        images = re.findall(r'!\[[^\]]*\]\((assets/scene-[a-z]+(?:-[a-z]+)?\.webp)\)', text)
-        if images != expected:
-            raise ValueError(f'Missing referenced scene in {name}')
-        for scene in scenes:
-            if scene['href'] not in text:
-                raise ValueError(f'Missing scene route in {name}')
-        lang = {'README.md': 'de', 'README.en.md': 'en', 'README.ru.md': 'ru'}[name]
-        entity_url = ENTITY_ROOM_BASE + ('?lang=en' if lang == 'en' else '')
-        wave_url = ENTITY_ROOM_BASE + ('?view=chain&lang=en#scarlet' if lang == 'en' else '?view=chain#scarlet')
-        if text.count(f']({entity_url})') != 1 or text.count(f']({wave_url})') != 1 or text.count(f']({ENTITY_ROOM_SOURCE})') != 1:
-            raise ValueError(f'Missing or duplicated entity room binding in {name}')
-        if not (text.index(f']({entity_url})') < text.index(f']({wave_url})') < text.index('halveth-forschungslabor/endeck/')):
-            raise ValueError(f'Entity rooms must stay with their parent scene in {name}')
+        # Preserve navigable local language and attribution documents.
+        for target in re.findall(r'\]\(([^)]+)\)', text):
+            if '://' in target or target.startswith(('mailto:', '#')):
+                continue
+            relative = target.split('#', 1)[0]
+            destination = (root / relative).resolve()
+            if not destination.is_relative_to(root.resolve()) or not destination.is_file():
+                raise ValueError(f'Missing local document in {name}: {relative}')
     for name in ('portfolio', 'history', 'downloads', 'data/claims.json'):
         path = root / name
         if path.is_file() or (path.is_dir() and any(path.rglob('*'))):
@@ -107,4 +125,4 @@ def check_profile(root=ROOT):
 
 if __name__ == '__main__':
     check_profile()
-    print('Three profile entries checked; two original captures, scene routes and current presentation verified.')
+    print('Three profile entries checked; four reviewed projects, experiments, name scope and original asset provenance verified.')
