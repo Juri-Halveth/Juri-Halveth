@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" role="img" aria-labelledby="title description">
+<title id="title">Korridot</title><desc id="description">Записывать работу программ. Исследовать события в пространстве. Bash · Python · JavaScript. Браузер + локально.</desc>
+<defs><linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171E2A"/><stop offset="1" stop-color="#10151E"/></linearGradient></defs>
+<style>.body{font:16px 'Segoe UI',Arial,sans-serif;fill:#C1CBD8}.small{font:12px 'Segoe UI',Arial,sans-serif;fill:#AAB8C9}</style>
+<rect x="1" y="1" width="438" height="238" rx="18" fill="url(#shade)" stroke="#354053" stroke-width="2"/>
+<path d="M22 1h396" stroke="#C8AEFF" stroke-width="2" opacity=".8"/>
+<g fill="none" stroke="#C8AEFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="47" cy="48" rx="25" ry="10" transform="rotate(-28 47 48)"/><ellipse cx="47" cy="48" rx="11" ry="23" transform="rotate(-28 47 48)"/><circle cx="47" cy="48" r="5"/><path d="M22 30h8m-4-4v8m36 29h9m-4-4v8"/></g>
+<text x="412" y="37" class="small" text-anchor="end">Браузер + локально</text>
+<text x="97" y="67" class="small">События · Состояния</text>
+<text x="28" y="116" fill="#F0F5FC" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="650">Korridot</text>
+<text x="28" y="147" class="body">Записывать работу программ.</text><text x="28" y="170" class="body">Исследовать события в пространстве.</text>
+<path d="M28 188h384" stroke="#293446"/>
+<rect x="28" y="199" width="48" height="25" rx="7" fill="#C8AEFF" fill-opacity=".09" stroke="#C8AEFF" stroke-opacity=".3"/><text x="38" y="216" fill="#C8AEFF" font-family="Segoe UI,Arial,sans-serif" font-size="12">Bash</text><rect x="84" y="199" width="62" height="25" rx="7" fill="#C8AEFF" fill-opacity=".09" stroke="#C8AEFF" stroke-opacity=".3"/><text x="94" y="216" fill="#C8AEFF" font-family="Segoe UI,Arial,sans-serif" font-size="12">Python</text><rect x="154" y="199" width="90" height="25" rx="7" fill="#C8AEFF" fill-opacity=".09" stroke="#C8AEFF" stroke-opacity=".3"/><text x="164" y="216" fill="#C8AEFF" font-family="Segoe UI,Arial,sans-serif" font-size="12">JavaScript</text>
+<path d="M392 204h12v12m-12 0 12-12" fill="none" stroke="#C8AEFF" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
