@@ -78,6 +78,8 @@
   "languages": {
     "de": {
       "tagline": "Code · Modelle · Experimente",
+      "verachel": "Web- und Social-Media-Gestaltung für",
+      "verachelWork": "Projektbeitrag ansehen",
       "heading": "Direkt ausprobieren",
       "more": "Experimente und Belege",
       "site": "Website",
@@ -155,6 +157,8 @@
     },
     "en": {
       "tagline": "Code · Models · Experiments",
+      "verachel": "Web and social media design for",
+      "verachelWork": "View project contribution",
       "heading": "Try the work",
       "more": "Experiments and evidence",
       "site": "Website",
@@ -232,6 +236,8 @@
     },
     "ru": {
       "tagline": "Код · Модели · Эксперименты",
+      "verachel": "Дизайн сайта и оформление соцсетей для",
+      "verachelWork": "Моя работа над проектом",
       "heading": "Попробовать",
       "more": "Эксперименты и проверки",
       "site": "Сайт",

@@ -18,4 +18,6 @@ Code · Models · Experiments
 | ◇ [State space](https://juri-halveth.github.io/halveth-scarlet/) | Create text variants, replay states and export JSON. | [Code](https://github.com/Juri-Halveth/halveth-scarlet) · [Functions](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md) |
 | ⌁ [Lucineta station](https://lucineta.de/quantus/) | Read node status and explore Quantus blocks. | [Code](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Checksums](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt) |
 
+Web and social media design for [VERACHEL](https://verachel.de/) · [View project contribution](https://juri-halveth.github.io/en/arbeiten/#verachel)
+
 [Website](https://juri-halveth.github.io/en/) · [Legal notice](https://halveth.de/impressum.html) · [Sources and rights](ASSET-NOTICES.md)

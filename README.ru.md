@@ -18,4 +18,6 @@
 | ◇ [Пространство состояний](https://juri-halveth.github.io/halveth-scarlet/) | Создавать варианты текста, повторять состояния, выгружать JSON. | [Код](https://github.com/Juri-Halveth/halveth-scarlet) · [Функции](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md) |
 | ⌁ [Станция Lucineta](https://lucineta.de/quantus/) | Читать статус узлов и исследовать блоки Quantus. | [Код](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Контрольные суммы](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt) |
 
+Дизайн сайта и оформление соцсетей для [VERACHEL](https://verachel.de/) · [Моя работа над проектом](https://juri-halveth.github.io/ru/arbeiten/#verachel)
+
 [Сайт](https://juri-halveth.github.io/ru/) · [Правовая информация](https://halveth.de/impressum.html) · [Источники и права](ASSET-NOTICES.md)

@@ -18,4 +18,6 @@ Code · Modelle · Experimente
 | ◇ [Zustandsraum](https://juri-halveth.github.io/halveth-scarlet/) | Textvarianten bilden, zurückspielen und als JSON mitnehmen. | [Code](https://github.com/Juri-Halveth/halveth-scarlet) · [Funktionen](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md) |
 | ⌁ [Lucineta-Station](https://lucineta.de/quantus/) | Node-Status lesen und Quantus-Blöcke erkunden. | [Code](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Prüfsummen](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt) |
 
+Web- und Social-Media-Gestaltung für [VERACHEL](https://verachel.de/) · [Projektbeitrag ansehen](https://juri-halveth.github.io/arbeiten/#verachel)
+
 [Website](https://juri-halveth.github.io/) · [Impressum](https://halveth.de/impressum.html) · [Quellen und Rechte](ASSET-NOTICES.md)

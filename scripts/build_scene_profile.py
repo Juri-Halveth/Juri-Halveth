@@ -63,7 +63,9 @@ def render(data,lang):
     for experiment in data['experiments']:
         row=localized[experiment['id']]
         lines.append(f"| {experiment['symbol']} [{row['name']}]({experiment['url']}) | {row['purpose']} | [{copy['code']}]({experiment['code']}) · [{row['label']}]({experiment['check']}) |")
-    lines.extend(['',f"[{copy['site']}]({BASE+copy['prefix']}) · [{copy['legal']}](https://halveth.de/impressum.html) · [{copy['sources']}](ASSET-NOTICES.md)",''])
+    work_url = f"{BASE}{copy['prefix']}arbeiten/#verachel"
+    lines.extend(['', f"{copy['verachel']} [VERACHEL](https://verachel.de/) · [{copy['verachelWork']}]({work_url})", '',
+                  f"[{copy['site']}]({BASE+copy['prefix']}) · [{copy['legal']}](https://halveth.de/impressum.html) · [{copy['sources']}](ASSET-NOTICES.md)", ''])
     return '\n'.join(lines)
 
 
