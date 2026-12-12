@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="84" viewBox="0 0 392 84" role="img" aria-labelledby="title description" color="#aabaff" font-family="Segoe UI,Arial,sans-serif">
+<title id="title">Field Difference Lab</title><desc id="description">Сравнение движений</desc>
+<defs>
+<linearGradient id="night" x2="0" y2="1"><stop stop-color="#151e30"/><stop offset="1" stop-color="#0b101e"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#aabaff" stop-opacity=".65"/><stop offset=".48" stop-color="#aabaff" stop-opacity=".21"/><stop offset="1" stop-color="#aabaff" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2=".95" y2=".75"><stop stop-color="#fff"/><stop offset=".52" stop-color="#aabaff"/><stop offset="1" stop-color="#aabaff" stop-opacity=".48"/></linearGradient>
+<linearGradient id="glass" x2=".15" y2="1"><stop stop-color="#aabaff" stop-opacity=".5"/><stop offset="1" stop-color="#aabaff" stop-opacity=".06"/></linearGradient>
+<clipPath id="frame"><rect x="2" y="4" width="388" height="76" rx="15"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="392" height="84" fill="url(#night)"/>
+<ellipse cx="46" cy="42" rx="86" ry="80" fill="url(#glow)" opacity=".32"/>
+<g transform="translate(46 42)" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M-21 0Q-7-22 9-12L18-6M-21 0Q-7 22 9 12L18 6"/>
+<path d="M-19 0H19" stroke-dasharray="2 5"/>
+<circle cx="-19" cy="0" r="3" fill="currentColor"/><circle cx="18" cy="-6" r="3"/>
+<circle cx="18" cy="6" r="3" fill="currentColor"/></g>
+<text x="89" y="37" fill="#f3f6ff" font-weight="600" font-size="20">Field Difference Lab</text>
+<text x="89" y="60" fill="#c6d1e5" font-size="16">Сравнение движений</text>
+<path d="M354 48L366 36M354 36H366V48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>

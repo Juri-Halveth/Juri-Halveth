@@ -89,32 +89,38 @@ def check_profile(root=ROOT):
             raise ValueError(f'Functional public labels required in {name}')
         if re.search(r'CLAIMED|CISSP|ISTQB|OSCE|open-research-branches|xai-40m', text, re.I):
             raise ValueError(f'Unsupported public claim in {name}')
-        if text.count('# Halveth') != 1 or re.search(r'\b(?:Juri|Юри|HALVETH)\b', visible_text):
+        if (text.count('<h1 ') != 1 or '<h1 align="center"><a ' not in text
+                or re.search(r'\b(?:Juri|Юри|HALVETH)\b', visible_text)):
             raise ValueError(f'One Halveth heading without a personal name required in {name}')
         lang = {'README.md': 'de', 'README.en.md': 'en', 'README.ru.md': 'ru'}[name]
-        table = re.search(r'<table>.*?</table>', text, re.S)
-        if not table:
-            raise ValueError(f'Missing project table in {name}')
-        cells = ET.fromstring(table.group()).findall('./*/tr/*')
-        if any(cell.get('valign') != 'bottom' or len(cell.findall('a')) != 3 for cell in cells):
-            raise ValueError(f'Keep project links aligned in {name}')
-        cards = [cell.find('a') for cell in cells]
-        expected_images = [f'assets/profile-{card}.{lang}.svg' for card in CARD_IDS]
-        if (any(a.find('img') is None for a in cards)
-                or [a.find('img').get('src') for a in cards] != [CARD_BASE + path for path in expected_images]
-                or [a.get('href') for a in cards] != list(CARD_ROUTES)
-                or text.count('assets/profile-') != len(CARD_IDS)):
-            raise ValueError(f'Four reviewed project routes required in {name}')
-        for link, image in zip(cards, expected_images):
-            img = link.find('img')
-            if img.get('alt') != ' ':
-                raise ValueError(f'Linked fallback text or missing space in {name}')
-            if not link.get('aria-label', '').strip():
+        images = [f'assets/halveth-mark.{lang}.svg']
+        images.extend(f'assets/profile-{card}.{lang}.svg' for card in CARD_IDS)
+        images.extend(f'assets/link-{key}.{lang}.svg' for key in ('field', 'state', 'station', 'verachel'))
+        urls = [PRIMARY_ENTRIES[name], *CARD_ROUTES, *EXPERIMENT_ROUTES, 'https://verachel.de/']
+        anchors = [ET.fromstring(a) for a in re.findall(r'<a [^>]*><img [^>]*/></a>', text)]
+        if (text.count('<img ') != len(images) or [a.get('href') for a in anchors] != urls
+                or any(a[0].get('src', '').partition('?')[0] != CARD_BASE + file
+                       for a, file in zip(anchors, images))):
+            raise ValueError(f'Four reviewed project routes and complete illustrated links required in {name}')
+        if not anchors[0].get('aria-label', '').startswith('Halveth · '):
+            raise ValueError(f'Accessible card description required in {name}')
+        details = re.search(r'<details>\s*<summary>[^<]+</summary>(.*?)</details>', text, re.S)
+        if not details or not all(f']({url})' in details[1] for url in urls[1:]):
+            raise ValueError(f'Missing text navigation in {name}')
+        for link, image in zip(anchors, images):
+            img = link[0]
+            if img.get('align') != 'middle':
+                raise ValueError(f'Keep project links aligned in {name}')
+            if img.get('alt') != '':
+                raise ValueError(f'Linked fallback text may flash in {name}')
+            label = link.get('aria-label', '').strip()
+            if not label:
                 raise ValueError(f'Accessible card description required in {name}')
             image_path = root / image
             if not image_path.is_file():
                 raise ValueError(f'Missing profile card in {name}')
-            svg = ET.fromstring(image_path.read_text(encoding='utf-8'))
+            payload = image_path.read_bytes()
+            svg = ET.fromstring(payload)
             sizes = [img.get(key, '') for key in ('width', 'height')]
             if sizes != [svg.get('width'), svg.get('height')] or not all(s.isdigit() and int(s) > 0 for s in sizes):
                 raise ValueError(f'Reserve the SVG dimensions in {name}')
@@ -123,11 +129,16 @@ def check_profile(root=ROOT):
                     raise ValueError(f'Active profile card content in {name}')
                 if any(key.lower().startswith('on') or key.rsplit('}', 1)[-1] in ('href', 'src') for key in element.attrib):
                     raise ValueError(f'External or active profile card reference in {name}')
+            if not svg.findtext('{*}title') or not label.startswith(svg.findtext('{*}title')):
+                raise ValueError(f'Accessible card description required in {name}')
+            if img.get('src') != CARD_BASE + image + '?v=' + hashlib.sha256(payload).hexdigest()[:12]:
+                raise ValueError(f'Stale profile image URL in {name}')
         for required in (*EXPERIMENT_ROUTES, 'https://halveth.de/impressum.html', 'ASSET-NOTICES.md'):
             if required not in text:
                 raise ValueError(f'Missing {required} in {name}')
         # Preserve navigable local language and attribution documents.
-        for target in re.findall(r'\]\(([^)]+)\)', text):
+        targets = re.findall(r'\]\(([^)]+)\)', text) + re.findall(r' href="([^"]+)"', text)
+        for target in targets:
             if '://' in target or target.startswith(('mailto:', '#')):
                 continue
             relative = target.split('#', 1)[0]
@@ -141,4 +152,4 @@ def check_profile(root=ROOT):
 
 if __name__ == '__main__':
     check_profile()
-    print('Three profile entries checked; four reviewed projects, experiments, name scope and original asset provenance verified.')
+    print('Three profile entries checked; nine illustrated links each, text navigation, name scope and original asset provenance verified.')

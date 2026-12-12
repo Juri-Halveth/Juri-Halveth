@@ -4,7 +4,7 @@ import shutil
 import tempfile
 import unittest
 from contextlib import contextmanager
-from check_profile import check_profile, ENTRIES, ROOT, GATEWAY_IMAGE, PRIMARY_ENTRIES, CARD_IDS, CARD_ROUTES
+from check_profile import check_profile, ENTRIES, ROOT, GATEWAY_IMAGE, CARD_ROUTES
 
 
 @contextmanager
@@ -133,13 +133,15 @@ class ProfileEntryTests(unittest.TestCase):
         for name in ENTRIES:
             for old, new, error in (
                 ('https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/', '', 'Four reviewed project routes'),
-                ('valign="bottom"', 'valign="middle"', 'Keep project links aligned'),
-                ('alt=" "', 'alt="Preview"', 'Linked fallback text'),
-                ('alt=" "', 'alt=""', 'Linked fallback text'),
-                ('alt=" "', '', 'Linked fallback text'),
+                ('align="middle"', 'align="baseline"', 'Keep project links aligned'),
+                ('alt=""', 'alt="Preview"', 'Linked fallback text'),
+                ('alt=""', 'alt=" "', 'Linked fallback text'),
+                ('alt=""', '', 'Linked fallback text'),
+                ('?v=', '?v=bad', 'Stale profile image URL'),
+                ('<details>', '<div>', 'Missing text navigation'),
                 ('aria-label="', 'title="', 'Accessible card description'),
-                ('width="440"', '', 'Reserve the SVG dimensions'),
-                ('height="240"', 'height="241"', 'Reserve the SVG dimensions'),
+                ('width="392"', '', 'Reserve the SVG dimensions'),
+                ('height="206"', 'height="207"', 'Reserve the SVG dimensions'),
             ):
                 with self.subTest(name=name, mutation=new), presentation_fixture() as root:
                     path = root / name
@@ -148,6 +150,20 @@ class ProfileEntryTests(unittest.TestCase):
                     path.write_text(text.replace(old, new, 1), encoding='utf-8')
                     with self.assertRaisesRegex(ValueError, error):
                         check_profile(root)
+
+    def test_every_illustration_has_a_text_route_and_a_matching_label(self):
+        for name in ENTRIES:
+            with self.subTest(name=name), presentation_fixture() as root:
+                path = root / name
+                original = path.read_text(encoding='utf-8')
+                self.assertEqual(original.count('<img '), 9)
+                self.assertIn('[VERACHEL](https://verachel.de/)', original)
+                path.write_text(original.replace('[VERACHEL](https://verachel.de/)', 'VERACHEL'), encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, 'Missing text navigation'):
+                    check_profile(root)
+                path.write_text(original.replace('aria-label="VERACHEL', 'aria-label="Nova'), encoding='utf-8')
+                with self.assertRaisesRegex(ValueError, 'Accessible card description'):
+                    check_profile(root)
 
     def test_missing_local_attribution_document_is_rejected(self):
         with presentation_fixture() as root:

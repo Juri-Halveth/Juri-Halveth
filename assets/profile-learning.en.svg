@@ -1,15 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" role="img" aria-labelledby="title description">
-<title id="title">Learning studio</title><desc id="description">Explore digital fundamentals. Learn programming by doing. JavaScript · HTML / CSS. In your browser.</desc>
-<defs><linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171E2A"/><stop offset="1" stop-color="#10151E"/></linearGradient></defs>
-<style>.body{font:16px 'Segoe UI',Arial,sans-serif;fill:#C1CBD8}.small{font:12px 'Segoe UI',Arial,sans-serif;fill:#AAB8C9}</style>
-<rect x="1" y="1" width="438" height="238" rx="18" fill="url(#shade)" stroke="#354053" stroke-width="2"/>
-<path d="M22 1h396" stroke="#F1CE8F" stroke-width="2" opacity=".8"/>
-<g fill="none" stroke="#F1CE8F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 27c10-4 19-4 27 1 9-5 19-5 29-1v43c-10-4-20-4-29 1-8-5-18-5-27-1zM48 28v43M30 39h10m-10 10h10m16-10h12m-12 10h12"/></g>
-<text x="412" y="37" class="small" text-anchor="end">In your browser</text>
-<text x="97" y="67" class="small">Lessons · Exercises</text>
-<text x="28" y="116" fill="#F0F5FC" font-family="Segoe UI,Arial,sans-serif" font-size="31" font-weight="650">Learning studio</text>
-<text x="28" y="147" class="body">Explore digital fundamentals.</text><text x="28" y="170" class="body">Learn programming by doing.</text>
-<path d="M28 188h384" stroke="#293446"/>
-<rect x="28" y="199" width="90" height="25" rx="7" fill="#F1CE8F" fill-opacity=".09" stroke="#F1CE8F" stroke-opacity=".3"/><text x="38" y="216" fill="#F1CE8F" font-family="Segoe UI,Arial,sans-serif" font-size="12">JavaScript</text><rect x="126" y="199" width="90" height="25" rx="7" fill="#F1CE8F" fill-opacity=".09" stroke="#F1CE8F" stroke-opacity=".3"/><text x="136" y="216" fill="#F1CE8F" font-family="Segoe UI,Arial,sans-serif" font-size="12">HTML / CSS</text>
-<path d="M392 204h12v12m-12 0 12-12" fill="none" stroke="#F1CE8F" stroke-width="1.7" stroke-linecap="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="206" viewBox="0 0 392 206" role="img" aria-labelledby="title description" color="#ffdb95" font-family="Segoe UI,Arial,sans-serif">
+<title id="title">Learning studio</title><desc id="description">Explore digital fundamentals. Learn programming by doing. In your browser JavaScript, HTML / CSS</desc>
+<defs>
+<linearGradient id="night" x2="0" y2="1"><stop stop-color="#342415"/><stop offset="1" stop-color="#0b101e"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffdb95" stop-opacity=".65"/><stop offset=".48" stop-color="#ffdb95" stop-opacity=".21"/><stop offset="1" stop-color="#ffdb95" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0" y1="0" x2=".95" y2=".75"><stop stop-color="#fff"/><stop offset=".52" stop-color="#ffdb95"/><stop offset="1" stop-color="#ffdb95" stop-opacity=".48"/></linearGradient>
+<linearGradient id="glass" x2=".15" y2="1"><stop stop-color="#ffdb95" stop-opacity=".5"/><stop offset="1" stop-color="#ffdb95" stop-opacity=".06"/></linearGradient>
+<clipPath id="frame"><rect x="2" y="4" width="388" height="198" rx="15"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="392" height="206" fill="url(#night)"/>
+<ellipse cx="196" cy="60" rx="175" ry="113" fill="url(#glow)" opacity=".54"/>
+<g fill="#e1eaff"><circle cx="12" cy="8" r=".5" opacity=".2"/><circle cx="212" cy="72" r=".8" opacity=".3"/><circle cx="58" cy="43" r="1" opacity=".4"/><circle cx="286" cy="20" r=".6" opacity=".5"/><circle cx="160" cy="102" r=".5" opacity=".6"/><circle cx="48" cy="91" r=".5" opacity=".7"/><circle cx="318" cy="86" r=".8" opacity=".2"/><circle cx="234" cy="87" r="1" opacity=".3"/><circle cx="164" cy="94" r=".6" opacity=".4"/><circle cx="108" cy="8" r=".5" opacity=".5"/><circle cx="66" cy="27" r=".5" opacity=".6"/><circle cx="38" cy="52" r=".8" opacity=".7"/><circle cx="24" cy="83" r="1" opacity=".2"/><circle cx="24" cy="21" r=".6" opacity=".3"/><circle cx="38" cy="64" r=".5" opacity=".4"/><circle cx="66" cy="14" r=".5" opacity=".5"/><circle cx="108" cy="69" r=".8" opacity=".6"/><circle cx="164" cy="31" r="1" opacity=".7"/><circle cx="234" cy="98" r=".6" opacity=".2"/><circle cx="318" cy="72" r=".5" opacity=".3"/><circle cx="48" cy="52" r=".5" opacity=".4"/><circle cx="160" cy="38" r=".8" opacity=".5"/><circle cx="286" cy="30" r="1" opacity=".6"/><circle cx="58" cy="28" r=".6" opacity=".7"/><circle cx="212" cy="32" r=".5" opacity=".2"/><circle cx="12" cy="42" r=".5" opacity=".3"/><circle cx="194" cy="58" r=".8" opacity=".4"/><circle cx="22" cy="80" r="1" opacity=".5"/><circle cx="232" cy="9" r=".6" opacity=".6"/><circle cx="88" cy="43" r=".5" opacity=".7"/><circle cx="326" cy="83" r=".5" opacity=".2"/><circle cx="210" cy="30" r=".8" opacity=".3"/><circle cx="108" cy="82" r="1" opacity=".4"/><circle cx="20" cy="41" r=".6" opacity=".5"/><circle cx="314" cy="105" r=".5" opacity=".6"/><circle cx="254" cy="76" r=".5" opacity=".7"/><circle cx="208" cy="53" r=".8" opacity=".2"/><circle cx="176" cy="36" r="1" opacity=".3"/><circle cx="158" cy="25" r=".6" opacity=".4"/><circle cx="154" cy="20" r=".5" opacity=".5"/><circle cx="164" cy="21" r=".5" opacity=".6"/><circle cx="188" cy="28" r=".8" opacity=".7"/><circle cx="226" cy="41" r="1" opacity=".2"/><circle cx="278" cy="60" r=".6" opacity=".3"/><circle cx="344" cy="85" r=".5" opacity=".4"/><circle cx="56" cy="17" r=".5" opacity=".5"/><circle cx="150" cy="54" r=".8" opacity=".6"/><circle cx="258" cy="97" r="1" opacity=".7"/><circle cx="12" cy="47" r=".6" opacity=".2"/><circle cx="148" cy="102" r=".5" opacity=".3"/><circle cx="298" cy="64" r=".5" opacity=".4"/><circle cx="94" cy="32" r=".8" opacity=".5"/><circle cx="272" cy="105" r="1" opacity=".6"/><circle cx="96" cy="85" r=".6" opacity=".7"/><circle cx="302" cy="71" r=".5" opacity=".2"/><circle cx="154" cy="63" r=".5" opacity=".3"/><circle cx="20" cy="61" r=".8" opacity=".4"/><circle cx="268" cy="65" r="1" opacity=".5"/><circle cx="162" cy="75" r=".6" opacity=".6"/><circle cx="70" cy="91" r=".5" opacity=".7"/><circle cx="360" cy="14" r=".5" opacity=".2"/><circle cx="296" cy="42" r=".8" opacity=".3"/><circle cx="246" cy="76" r="1" opacity=".4"/><circle cx="210" cy="17" r=".6" opacity=".5"/><circle cx="188" cy="63" r=".5" opacity=".6"/></g>
+<g transform="translate(196 62)"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<g opacity=".46"><path d="M-52 -4H-71L-87 -20H-100M-51 13H-72L-82 23H-98M52-4H71L87-20H100M51 13H72L82 23H98"/>
+<circle cx="-100" cy="-20" r="2"/><circle cx="100" cy="-20" r="2"/><circle cx="-98" cy="23" r="2"/><circle cx="98" cy="23" r="2"/></g>
+<g stroke-width="2.3">
+<path d="M-47-5V32Q-17 32 0 43Q17 32 47 32V-5" fill="#302131"/>
+<path d="M-40-12Q-15-12 0 0Q15-12 40-12V25Q16 25 0 37Q-16 25-40 25Z" fill="url(#glass)" stroke="url(#metal)"/>
+<path d="M0 1V36M-31-3Q-19-2-9 4M-31 5Q-19 6-9 12M-31 13Q-19 14-9 20M31-3Q19-2 9 4M31 5Q19 6 9 12M31 13Q19 14 9 20" stroke-width="1.6"/>
+<path d="M-13-40L-23-31L-13-22M13-40L23-31L13-22M4-45L-4-17" stroke="#ffe6aa" stroke-width="3.1"/>
+</g></g></g>
+<path transform="translate(65 75) scale(0.9)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/><path transform="translate(113 29) scale(0.7)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/><path transform="translate(269 27) scale(0.85)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/><path transform="translate(311 78) scale(0.65)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/><path transform="translate(106 99) scale(0.58)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/>
+<path d="M355 34L367 22M355 22H367V34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g text-anchor="middle">
+<text x="196" y="146" font-size="29" font-weight="650" fill="#f7f9ff">Learning studio</text>
+<text x="196" y="178" font-size="18" fill="currentColor">Learn to code</text>
+</g>
+</g></svg>

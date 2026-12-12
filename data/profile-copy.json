@@ -1,6 +1,6 @@
 {
-  "schema": "halveth.profile-projects.v2",
-  "observed": "2026-12-04",
+  "schema": "halveth.profile-projects.v3",
+  "observed": "2026-12-12",
   "cards": [
     {
       "id": "korridot",
@@ -13,7 +13,8 @@
         "Python",
         "JavaScript"
       ],
-      "accent": "#C8AEFF"
+      "accent": "#d5bbff",
+      "shade": "#211740"
     },
     {
       "id": "research",
@@ -25,7 +26,8 @@
         "JavaScript",
         "Python"
       ],
-      "accent": "#89DEC7"
+      "accent": "#91f2d5",
+      "shade": "#092c32"
     },
     {
       "id": "nova",
@@ -37,7 +39,8 @@
         "Python 3.11+",
         "CLI"
       ],
-      "accent": "#9AC9FF"
+      "accent": "#aedaff",
+      "shade": "#112346"
     },
     {
       "id": "learning",
@@ -49,27 +52,25 @@
         "JavaScript",
         "HTML / CSS"
       ],
-      "accent": "#F1CE8F"
+      "accent": "#ffdb95",
+      "shade": "#342415"
     }
   ],
   "experiments": [
     {
       "id": "field",
-      "symbol": "↔",
       "url": "https://juri-halveth.github.io/halveth-field-difference-lab/",
       "code": "https://github.com/Juri-Halveth/halveth-field-difference-lab",
       "check": "https://github.com/Juri-Halveth/halveth-field-difference-lab/blob/main/physics.test.mjs"
     },
     {
       "id": "state",
-      "symbol": "◇",
       "url": "https://juri-halveth.github.io/halveth-scarlet/",
       "code": "https://github.com/Juri-Halveth/halveth-scarlet",
       "check": "https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md"
     },
     {
       "id": "station",
-      "symbol": "⌁",
       "url": "https://lucineta.de/quantus/",
       "code": "https://lucineta.de/quantus/lucineta-blockraum-source.zip",
       "check": "https://lucineta.de/quantus/blockraum-SHA256SUMS.txt"
@@ -78,19 +79,14 @@
   "languages": {
     "de": {
       "tagline": "Code · Modelle · Experimente",
-      "verachel": "Web- und Social-Media-Gestaltung für",
-      "verachelWork": "Projektbeitrag ansehen",
-      "heading": "Direkt ausprobieren",
-      "more": "Experimente und Belege",
+      "verachelWork": "Webdesign & Social Media",
+      "more": "Code, Tests und Quellen",
       "site": "Website",
       "legal": "Impressum",
       "sources": "Quellen und Rechte",
       "code": "Code",
       "test": "Tests",
       "check": "Prüfung",
-      "open": "Öffnen",
-      "purpose": "Was du damit machst",
-      "links": "Quellen",
       "prefix": "",
       "cards": [
         {
@@ -101,7 +97,7 @@
             "Ereignisse räumlich erkunden."
           ],
           "mode": "Browser + lokal",
-          "logic": "Ereignisse · Zustände"
+          "caption": "Abläufe in 3D erkunden"
         },
         {
           "id": "research",
@@ -111,7 +107,7 @@
             "Annahmen mit Gegenproben prüfen."
           ],
           "mode": "Browser + Code",
-          "logic": "Regeln · Gegenproben"
+          "caption": "Regeln ändern, Folgen prüfen"
         },
         {
           "id": "nova",
@@ -121,7 +117,7 @@
             "Korrekturen und Arbeit fortsetzen."
           ],
           "mode": "Lokales Werkzeug",
-          "logic": "Quellen · Revisionen"
+          "caption": "Quellen wiederfinden"
         },
         {
           "id": "learning",
@@ -131,45 +127,41 @@
             "Programmieren praktisch lernen."
           ],
           "mode": "Im Browser",
-          "logic": "Lektionen · Übungen"
+          "caption": "Programmieren lernen"
         }
       ],
       "experiments": [
         {
           "id": "field",
           "name": "Field Difference Lab",
-          "purpose": "Gleicher Start, andere Regel: Bewegungen vergleichen.",
+          "purpose": "Bewegungen vergleichen",
           "label": "Modelltests"
         },
         {
           "id": "state",
           "name": "Zustandsraum",
-          "purpose": "Textvarianten bilden, zurückspielen und als JSON mitnehmen.",
+          "purpose": "Textvarianten testen",
           "label": "Funktionen"
         },
         {
           "id": "station",
           "name": "Lucineta-Station",
-          "purpose": "Node-Status lesen und Quantus-Blöcke erkunden.",
+          "purpose": "Quantus-Blöcke erkunden",
           "label": "Prüfsummen"
         }
-      ]
+      ],
+      "contribution": "Projektbeitrag ansehen"
     },
     "en": {
       "tagline": "Code · Models · Experiments",
-      "verachel": "Web and social media design for",
-      "verachelWork": "View project contribution",
-      "heading": "Try the work",
-      "more": "Experiments and evidence",
+      "verachelWork": "Web design & social media",
+      "more": "Code, tests and sources",
       "site": "Website",
       "legal": "Legal notice",
       "sources": "Sources and rights",
       "code": "Code",
       "test": "Tests",
       "check": "Review",
-      "open": "Open",
-      "purpose": "What you can do",
-      "links": "Sources",
       "prefix": "en/",
       "cards": [
         {
@@ -180,7 +172,7 @@
             "Explore events in space."
           ],
           "mode": "Browser + local",
-          "logic": "Events · States"
+          "caption": "Explore events in 3D"
         },
         {
           "id": "research",
@@ -190,7 +182,7 @@
             "Challenge assumptions with tests."
           ],
           "mode": "Browser + code",
-          "logic": "Rules · Counterchecks"
+          "caption": "Change rules and test outcomes"
         },
         {
           "id": "nova",
@@ -200,7 +192,7 @@
             "Keep corrections and continue work."
           ],
           "mode": "Local tool",
-          "logic": "Sources · Revisions"
+          "caption": "Find your sources"
         },
         {
           "id": "learning",
@@ -210,45 +202,41 @@
             "Learn programming by doing."
           ],
           "mode": "In your browser",
-          "logic": "Lessons · Exercises"
+          "caption": "Learn to code"
         }
       ],
       "experiments": [
         {
           "id": "field",
           "name": "Field Difference Lab",
-          "purpose": "Same start, different rule: compare motion.",
+          "purpose": "Compare motion",
           "label": "Model tests"
         },
         {
           "id": "state",
           "name": "State space",
-          "purpose": "Create text variants, replay states and export JSON.",
+          "purpose": "Try text variations",
           "label": "Functions"
         },
         {
           "id": "station",
           "name": "Lucineta station",
-          "purpose": "Read node status and explore Quantus blocks.",
+          "purpose": "Explore Quantus blocks",
           "label": "Checksums"
         }
-      ]
+      ],
+      "contribution": "View project contribution"
     },
     "ru": {
       "tagline": "Код · Модели · Эксперименты",
-      "verachel": "Дизайн сайта и оформление соцсетей для",
-      "verachelWork": "Моя работа над проектом",
-      "heading": "Попробовать",
-      "more": "Эксперименты и проверки",
+      "verachelWork": "Веб-дизайн и соцсети",
+      "more": "Код, тесты и источники",
       "site": "Сайт",
       "legal": "Правовая информация",
       "sources": "Источники и права",
       "code": "Код",
       "test": "Тесты",
       "check": "Проверка",
-      "open": "Открыть",
-      "purpose": "Что можно сделать",
-      "links": "Источники",
       "prefix": "ru/",
       "cards": [
         {
@@ -259,7 +247,7 @@
             "Исследовать события в пространстве."
           ],
           "mode": "Браузер + локально",
-          "logic": "События · Состояния"
+          "caption": "События в 3D"
         },
         {
           "id": "research",
@@ -269,7 +257,7 @@
             "Проверять допущения примерами."
           ],
           "mode": "Браузер + код",
-          "logic": "Правила · Контрпримеры"
+          "caption": "Как правила меняют результат"
         },
         {
           "id": "nova",
@@ -279,7 +267,7 @@
             "Сохранять исправления и продолжать."
           ],
           "mode": "Локальный инструмент",
-          "logic": "Источники · Версии"
+          "caption": "Поиск источников"
         },
         {
           "id": "learning",
@@ -289,29 +277,30 @@
             "Учиться программировать на практике."
           ],
           "mode": "В браузере",
-          "logic": "Уроки · Упражнения"
+          "caption": "Учиться программировать"
         }
       ],
       "experiments": [
         {
           "id": "field",
           "name": "Field Difference Lab",
-          "purpose": "Один старт, другое правило: сравнить движение.",
+          "purpose": "Сравнение движений",
           "label": "Тесты модели"
         },
         {
           "id": "state",
           "name": "Пространство состояний",
-          "purpose": "Создавать варианты текста, повторять состояния, выгружать JSON.",
+          "purpose": "Варианты текста",
           "label": "Функции"
         },
         {
           "id": "station",
           "name": "Станция Lucineta",
-          "purpose": "Читать статус узлов и исследовать блоки Quantus.",
+          "purpose": "Блоки Quantus",
           "label": "Контрольные суммы"
         }
-      ]
+      ],
+      "contribution": "Моя работа над проектом"
     }
   }
 }
