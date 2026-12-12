@@ -15,6 +15,7 @@ PRIMARY_ENTRIES = {
     'README.en.md': 'https://juri-halveth.github.io/en/',
     'README.ru.md': 'https://juri-halveth.github.io/ru/',
 }
+CARD_BASE = 'https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/'
 CARD_IDS = ('korridot', 'research', 'nova', 'learning')
 CARD_ROUTES = (
     'https://juri-halveth.github.io/console-only/',
@@ -83,7 +84,7 @@ def check_profile(root=ROOT):
             raise ValueError(f'Missing profile entry: {name}')
         text = path.read_text(encoding='utf-8')
         visible_text = re.sub(r'\]\([^)]*\)', ']', text)
-        visible_text = re.sub(r' href="[^"]*"', '', visible_text)
+        visible_text = re.sub(r' (?:href|src)="[^"]*"', '', visible_text)
         if re.search(r'\b(?:SCARLET|ENDECK|FORTUNA|TRIAD)\b', visible_text, re.I):
             raise ValueError(f'Functional public labels required in {name}')
         if re.search(r'CLAIMED|CISSP|ISTQB|OSCE|open-research-branches|xai-40m', text, re.I):
@@ -100,7 +101,7 @@ def check_profile(root=ROOT):
         cards = [cell.find('a') for cell in cells]
         expected_images = [f'assets/profile-{card}.{lang}.svg' for card in CARD_IDS]
         if (any(a.find('img') is None for a in cards)
-                or [a.find('img').get('src') for a in cards] != expected_images
+                or [a.find('img').get('src') for a in cards] != [CARD_BASE + path for path in expected_images]
                 or [a.get('href') for a in cards] != list(CARD_ROUTES)
                 or text.count('assets/profile-') != len(CARD_IDS)):
             raise ValueError(f'Four reviewed project routes required in {name}')

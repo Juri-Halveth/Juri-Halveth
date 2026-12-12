@@ -8,6 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {'de': 'README.md', 'en': 'README.en.md', 'ru': 'README.ru.md'}
 LANGUAGE_LINKS = '[Deutsch](README.md) · [English](README.en.md) · [Русский](README.ru.md)'
 BASE = 'https://juri-halveth.github.io/'
+# Relative profile paths trigger a redirect with Cache-Control: no-cache.
+# Request the final URL directly so a warm reload can reuse the cached SVG.
+CARD_BASE = 'https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/'
 CARD_WIDTH, CARD_HEIGHT = 440, 240
 ICONS = {
     'korridot': '<ellipse cx="47" cy="48" rx="25" ry="10" transform="rotate(-28 47 48)"/><ellipse cx="47" cy="48" rx="11" ry="23" transform="rotate(-28 47 48)"/><circle cx="47" cy="48" r="5"/><path d="M22 30h8m-4-4v8m36 29h9m-4-4v8"/>',
@@ -54,7 +57,7 @@ def render(data,lang):
     for card in data['cards']:
         text=local[card['id']]
         label=text['title']+' — '+' '.join(text['description'])+' '+', '.join(card['tech'])
-        image=f"assets/profile-{card['id']}.{lang}.svg"
+        image=f"{CARD_BASE}assets/profile-{card['id']}.{lang}.svg"
         check_label=copy['check'] if card['id']=='learning' else copy['test']
         # Firefox can paint linked alt text while the SVG is still in flight.
         # Name the link instead and reserve the SVG ratio before the first paint.
