@@ -7,14 +7,15 @@ const playwright = require('playwright');
 const images = '.markdown-body img[src*="assets/profile-"]';
 const assets = /\/assets\/profile-(?:korridot|research|nova|learning)\.de\.svg(?:\?|$)/;
 
-async function check(browser, viewport) {
+async function check(browser, viewport, failFirst = false) {
   const page = await browser.newPage({ viewport, locale: 'de-DE' });
   const gates = new Map();
   try {
     await page.route(assets, async route => {
       const file = new URL(route.request().url()).pathname.split('/').pop();
       await new Promise(resolve => gates.set(file, resolve));
-      await route.continue();
+      if (failFirst && file === 'profile-korridot.de.svg') await route.abort();
+      else await route.continue();
     });
     await page.addInitScript(selector => {
       window.cardFrames = [];
@@ -49,7 +50,8 @@ async function check(browser, viewport) {
         return new URL(img.src).pathname.split('/').pop();
       });
       gates.get(file)();
-      await card.evaluate(img => img.decode());
+      const decoded = await card.evaluate(img => img.decode().then(() => true, () => false));
+      assert.equal(decoded, !(failFirst && index === 0));
       await page.evaluate(() => new Promise(resolve =>
         requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
     }
@@ -58,10 +60,12 @@ async function check(browser, viewport) {
     assert.equal(last.length, (4 + 8 + 1) * 4);
     for (const frame of frames) {
       assert.equal(frame.length, last.length);
-      assert(frame.every((v, i) => Math.abs(v - last[i]) <= 1),
+      // The failed image can shrink to a native broken-image icon. All links
+      // and the other three images must keep their geometry.
+      assert(frame.every((v, i) => (failFirst && i < 4) || Math.abs(v - last[i]) <= 1),
         'Card, link or following heading moved by more than one CSS pixel');
     }
-    console.log(viewport.width, 'px,', frames.length, 'stable profile frames');
+    console.log(viewport.width, 'px,', failFirst ? 'one failed image,' : 'all loaded,', frames.length, 'stable frames');
   } finally {
     for (const release of gates.values()) release();
     await page.close();
@@ -73,8 +77,10 @@ async function main() {
   assert(['chromium', 'firefox', 'webkit'].includes(engine));
   const browser = await playwright[engine].launch();
   try {
-    await check(browser, { width: 1440, height: 1000 });
-    await check(browser, { width: 390, height: 844 });
+    for (const viewport of [{ width: 1440, height: 1000 }, { width: 390, height: 844 }]) {
+      await check(browser, viewport);
+      await check(browser, viewport, true);
+    }
   } finally {
     await browser.close();
   }

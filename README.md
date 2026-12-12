@@ -6,9 +6,16 @@ Code · Modelle · Experimente
 
 ## Direkt ausprobieren
 
-| <a href="https://juri-halveth.github.io/console-only/" aria-label="Korridot — Softwareläufe aufzeichnen. Ereignisse räumlich erkunden. Bash, Python, JavaScript"><img src="assets/profile-korridot.de.svg" alt=" " width="440" height="240" /></a><br>[Code](https://github.com/Juri-Halveth/console-only) · [Tests](https://github.com/Juri-Halveth/console-only/tree/main/tests) | <a href="https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment" aria-label="Forschungslabor — Systeme und Regeln ausprobieren. Annahmen mit Gegenproben prüfen. JavaScript, Python"><img src="assets/profile-research.de.svg" alt=" " width="440" height="240" /></a><br>[Code](https://github.com/Juri-Halveth/halveth-forschungslabor) · [Tests](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/branches/encounter-systems/model.test.mjs) |
-| --- | --- |
-| <a href="https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen" aria-label="Nova — Quellen wiederfinden. Korrekturen und Arbeit fortsetzen. Python 3.11+, CLI"><img src="assets/profile-nova.de.svg" alt=" " width="440" height="240" /></a><br>[Code](https://github.com/Juri-Halveth/lucinet-seedspace) · [Tests](https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests) | <a href="https://gratis-lernen.de/#home" aria-label="Lernstudio — Digitale Grundlagen entdecken. Programmieren praktisch lernen. JavaScript, HTML / CSS"><img src="assets/profile-learning.de.svg" alt=" " width="440" height="240" /></a><br>[Code](https://github.com/Juri-Halveth/lernstudio) · [Prüfung](https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen) |
+<table>
+<thead><tr>
+<th valign="bottom"><a href="https://juri-halveth.github.io/console-only/" aria-label="Korridot — Softwareläufe aufzeichnen. Ereignisse räumlich erkunden. Bash, Python, JavaScript"><img src="assets/profile-korridot.de.svg" alt=" " width="440" height="240" /></a><br /><a href="https://github.com/Juri-Halveth/console-only">Code</a> · <a href="https://github.com/Juri-Halveth/console-only/tree/main/tests">Tests</a></th>
+<th valign="bottom"><a href="https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment" aria-label="Forschungslabor — Systeme und Regeln ausprobieren. Annahmen mit Gegenproben prüfen. JavaScript, Python"><img src="assets/profile-research.de.svg" alt=" " width="440" height="240" /></a><br /><a href="https://github.com/Juri-Halveth/halveth-forschungslabor">Code</a> · <a href="https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/branches/encounter-systems/model.test.mjs">Tests</a></th>
+</tr></thead>
+<tbody><tr>
+<td valign="bottom"><a href="https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen" aria-label="Nova — Quellen wiederfinden. Korrekturen und Arbeit fortsetzen. Python 3.11+, CLI"><img src="assets/profile-nova.de.svg" alt=" " width="440" height="240" /></a><br /><a href="https://github.com/Juri-Halveth/lucinet-seedspace">Code</a> · <a href="https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests">Tests</a></td>
+<td valign="bottom"><a href="https://gratis-lernen.de/#home" aria-label="Lernstudio — Digitale Grundlagen entdecken. Programmieren praktisch lernen. JavaScript, HTML / CSS"><img src="assets/profile-learning.de.svg" alt=" " width="440" height="240" /></a><br /><a href="https://github.com/Juri-Halveth/lernstudio">Code</a> · <a href="https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen">Prüfung</a></td>
+</tr></tbody>
+</table>
 
 ## Experimente und Belege
 
