@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {'de': 'README.md', 'en': 'README.en.md', 'ru': 'README.ru.md'}
 LANGUAGE_LINKS = '[Deutsch](README.md) · [English](README.en.md) · [Русский](README.ru.md)'
 BASE = 'https://juri-halveth.github.io/'
+CARD_WIDTH, CARD_HEIGHT = 440, 240
 ICONS = {
     'korridot': '<ellipse cx="47" cy="48" rx="25" ry="10" transform="rotate(-28 47 48)"/><ellipse cx="47" cy="48" rx="11" ry="23" transform="rotate(-28 47 48)"/><circle cx="47" cy="48" r="5"/><path d="M22 30h8m-4-4v8m36 29h9m-4-4v8"/>',
     'research': '<path d="M36 22h23m-17 0v18L25 67a8 8 0 0 0 7 12h32a8 8 0 0 0 7-12L54 40V22M35 55h27"/><circle cx="43" cy="64" r="2"/><circle cx="55" cy="71" r="2"/><path d="m63 34 4 4 9-10"/>',
@@ -28,7 +29,7 @@ def card_svg(common, localized):
         pills.append(f'<rect x="{x}" y="199" width="{width}" height="25" rx="7" fill="{accent}" fill-opacity=".09" stroke="{accent}" stroke-opacity=".3"/><text x="{x+10}" y="216" fill="{accent}" font-family="Segoe UI,Arial,sans-serif" font-size="12">{esc(label)}</text>')
         x+=width+8
     texts=''.join(f'<text x="28" y="{147+i*23}" class="body">{esc(line)}</text>' for i,line in enumerate(lines))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="440" height="240" viewBox="0 0 440 240" role="img" aria-labelledby="title description">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{CARD_WIDTH}" height="{CARD_HEIGHT}" viewBox="0 0 {CARD_WIDTH} {CARD_HEIGHT}" role="img" aria-labelledby="title description">
 <title id="title">{esc(localized['title'])}</title><desc id="description">{esc(description)}</desc>
 <defs><linearGradient id="shade" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171E2A"/><stop offset="1" stop-color="#10151E"/></linearGradient></defs>
 <style>.body{{font:16px 'Segoe UI',Arial,sans-serif;fill:#C1CBD8}}.small{{font:12px 'Segoe UI',Arial,sans-serif;fill:#AAB8C9}}</style>
@@ -52,10 +53,18 @@ def render(data,lang):
     entries=[]
     for card in data['cards']:
         text=local[card['id']]
-        alt=text['title']+' — '+' '.join(text['description'])+' '+', '.join(card['tech'])
+        label=text['title']+' — '+' '.join(text['description'])+' '+', '.join(card['tech'])
         image=f"assets/profile-{card['id']}.{lang}.svg"
         check_label=copy['check'] if card['id']=='learning' else copy['test']
-        entries.append(f"[![{alt}]({image})]({card['url']})<br>[{copy['code']}]({card['code']}) · [{check_label}]({card['check']})")
+        # Firefox can paint linked alt text while the SVG is still in flight.
+        # Name the link instead and reserve the SVG ratio before the first paint.
+        # One space avoids Chromium's 440px minimum width for a failed alt=""
+        # image in a table. GitHub preserves this space and the link label.
+        entries.append(
+            f'<a href="{html.escape(card["url"])}" aria-label="{html.escape(label)}">'
+            f'<img src="{image}" alt=" " width="{CARD_WIDTH}" height="{CARD_HEIGHT}" /></a>'
+            f"<br>[{copy['code']}]({card['code']}) · [{check_label}]({card['check']})"
+        )
     lines=[LANGUAGE_LINKS,'','# Halveth','',copy['tagline'],'',f"## {copy['heading']}",'',
         '| '+entries[0]+' | '+entries[1]+' |','| --- | --- |','| '+entries[2]+' | '+entries[3]+' |','',
         f"## {copy['more']}",'',f"| | {copy['purpose']} | {copy['links']} |",'| --- | --- | --- |']
