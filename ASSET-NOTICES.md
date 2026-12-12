@@ -44,3 +44,9 @@ Access, download, a fork, a link or silence creates no payment obligation.
 Die zwölf Dateien `assets/profile-*.svg` zeigen Korridot, Forschungslabor, Nova und Lernstudio in Deutsch, Englisch und Russisch. Symbole, Beschreibungen und Technikangaben entstehen aus `data/profile-copy.json` durch `scripts/build_scene_profile.py`. Die Bilder enthalten keine Skripte oder externen Ressourcen. Sie sind Navigationsgrafiken, keine Produktaufnahmen und keine Zertifizierungen.
 
 Die angegebenen Sprachen beziehen sich auf die verlinkten Arbeitsbestände. Die Karten unterscheiden Browserangebote und lokale Werkzeuge. Die frühere Vier-Bereiche-Fassung wird durch diese konkreten Projekte ersetzt. Die oben dokumentierten historischen Aufnahmen und ihre Herkunft bleiben unverändert erhalten. Die Rechte der verlinkten Projekte richten sich weiter nach deren eigenen Lizenz- und Herkunftsdokumenten.
+
+## Illustrationen im Profil · 12. Dezember 2026
+
+Jede Sprachfassung enthält eine Wortmarke, vier große Projektkarten und vier kompakte Projektlinks. Die statischen SVGs entstehen aus den Texten in `data/profile-copy.json` und den Vektorzeichnungen in `scripts/profile_art.py`. Der bestehende Builder `scripts/build_scene_profile.py` erzeugt daraus die drei Profile und alle 27 Grafiken. Die Motive kennzeichnen die Themen der Projekte. Die Dokumentation der früheren Fassungen bleibt erhalten.
+
+Alle acht Ziele sind auch über die aufklappbare Textliste erreichbar. Dort stehen Quellcode, Tests und die Angaben zum Beitrag für VERACHEL. Die Illustrationen laden keine externen Ressourcen.

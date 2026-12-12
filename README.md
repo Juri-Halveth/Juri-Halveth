@@ -1,30 +1,35 @@
-[Deutsch](README.md) · [English](README.en.md) · [Русский](README.ru.md)
+<p align="center"><a href="README.md">Deutsch</a> · <a href="README.en.md">English</a> · <a href="README.ru.md">Русский</a></p>
 
-# Halveth
+<h1 align="center"><a href="https://juri-halveth.github.io/" aria-label="Halveth · Code · Modelle · Experimente"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/halveth-mark.de.svg?v=20e4fa762be3" alt="" align="middle" width="790" height="144" /></a></h1>
 
-Code · Modelle · Experimente
+<p align="center">
+<a href="https://juri-halveth.github.io/console-only/" aria-label="Korridot — Abläufe in 3D erkunden. Browser + lokal."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-korridot.de.svg?v=3e0f64745dbc" alt="" align="middle" width="392" height="206" /></a> <a href="https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment" aria-label="Forschungslabor — Regeln ändern, Folgen prüfen. Browser + Code."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-research.de.svg?v=17970a36fa78" alt="" align="middle" width="392" height="206" /></a><br />
+<a href="https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen" aria-label="Nova — Quellen wiederfinden. Lokales Werkzeug."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-nova.de.svg?v=a29821771430" alt="" align="middle" width="392" height="206" /></a> <a href="https://gratis-lernen.de/#home" aria-label="Lernstudio — Programmieren lernen. Im Browser."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-learning.de.svg?v=9d60cac16631" alt="" align="middle" width="392" height="206" /></a>
+</p>
 
-## Direkt ausprobieren
+<p align="center">
+<a href="https://juri-halveth.github.io/halveth-field-difference-lab/" aria-label="Field Difference Lab — Bewegungen vergleichen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-field.de.svg?v=a6fea45a0274" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/halveth-scarlet/" aria-label="Zustandsraum — Textvarianten testen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-state.de.svg?v=5343cc8d0424" alt="" align="middle" width="392" height="84" /></a><br />
+<a href="https://lucineta.de/quantus/" aria-label="Lucineta-Station — Quantus-Blöcke erkunden"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-station.de.svg?v=51d0c955ce12" alt="" align="middle" width="392" height="84" /></a> <a href="https://verachel.de/" aria-label="VERACHEL — Webdesign &amp; Social Media"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-verachel.de.svg?v=f7b2e7f87e37" alt="" align="middle" width="392" height="84" /></a>
+</p>
 
-<table>
-<thead><tr>
-<th valign="bottom"><a href="https://juri-halveth.github.io/console-only/" aria-label="Korridot — Softwareläufe aufzeichnen. Ereignisse räumlich erkunden. Bash, Python, JavaScript"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-korridot.de.svg" alt=" " width="440" height="240" /></a><br /><a href="https://github.com/Juri-Halveth/console-only">Code</a> · <a href="https://github.com/Juri-Halveth/console-only/tree/main/tests">Tests</a></th>
-<th valign="bottom"><a href="https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment" aria-label="Forschungslabor — Systeme und Regeln ausprobieren. Annahmen mit Gegenproben prüfen. JavaScript, Python"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-research.de.svg" alt=" " width="440" height="240" /></a><br /><a href="https://github.com/Juri-Halveth/halveth-forschungslabor">Code</a> · <a href="https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/branches/encounter-systems/model.test.mjs">Tests</a></th>
-</tr></thead>
-<tbody><tr>
-<td valign="bottom"><a href="https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen" aria-label="Nova — Quellen wiederfinden. Korrekturen und Arbeit fortsetzen. Python 3.11+, CLI"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-nova.de.svg" alt=" " width="440" height="240" /></a><br /><a href="https://github.com/Juri-Halveth/lucinet-seedspace">Code</a> · <a href="https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests">Tests</a></td>
-<td valign="bottom"><a href="https://gratis-lernen.de/#home" aria-label="Lernstudio — Digitale Grundlagen entdecken. Programmieren praktisch lernen. JavaScript, HTML / CSS"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-learning.de.svg" alt=" " width="440" height="240" /></a><br /><a href="https://github.com/Juri-Halveth/lernstudio">Code</a> · <a href="https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen">Prüfung</a></td>
-</tr></tbody>
-</table>
+<div align="center">
+<details>
+<summary>Code, Tests und Quellen</summary>
 
-## Experimente und Belege
+<div align="left">
 
-| | Was du damit machst | Quellen |
-| --- | --- | --- |
-| ↔ [Field Difference Lab](https://juri-halveth.github.io/halveth-field-difference-lab/) | Gleicher Start, andere Regel: Bewegungen vergleichen. | [Code](https://github.com/Juri-Halveth/halveth-field-difference-lab) · [Modelltests](https://github.com/Juri-Halveth/halveth-field-difference-lab/blob/main/physics.test.mjs) |
-| ◇ [Zustandsraum](https://juri-halveth.github.io/halveth-scarlet/) | Textvarianten bilden, zurückspielen und als JSON mitnehmen. | [Code](https://github.com/Juri-Halveth/halveth-scarlet) · [Funktionen](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md) |
-| ⌁ [Lucineta-Station](https://lucineta.de/quantus/) | Node-Status lesen und Quantus-Blöcke erkunden. | [Code](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Prüfsummen](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt) |
+- [Korridot](https://juri-halveth.github.io/console-only/) · [Code](https://github.com/Juri-Halveth/console-only) · [Tests](https://github.com/Juri-Halveth/console-only/tree/main/tests)
+- [Forschungslabor](https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment) · [Code](https://github.com/Juri-Halveth/halveth-forschungslabor) · [Tests](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/branches/encounter-systems/model.test.mjs)
+- [Nova](https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen) · [Code](https://github.com/Juri-Halveth/lucinet-seedspace) · [Tests](https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests)
+- [Lernstudio](https://gratis-lernen.de/#home) · [Code](https://github.com/Juri-Halveth/lernstudio) · [Prüfung](https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen)
+- [Field Difference Lab](https://juri-halveth.github.io/halveth-field-difference-lab/) · [Code](https://github.com/Juri-Halveth/halveth-field-difference-lab) · [Modelltests](https://github.com/Juri-Halveth/halveth-field-difference-lab/blob/main/physics.test.mjs)
+- [Zustandsraum](https://juri-halveth.github.io/halveth-scarlet/) · [Code](https://github.com/Juri-Halveth/halveth-scarlet) · [Funktionen](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md)
+- [Lucineta-Station](https://lucineta.de/quantus/) · [Code](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Prüfsummen](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt)
+- [VERACHEL](https://verachel.de/) · [Projektbeitrag ansehen](https://juri-halveth.github.io/arbeiten/#verachel)
 
-Web- und Social-Media-Gestaltung für [VERACHEL](https://verachel.de/) · [Projektbeitrag ansehen](https://juri-halveth.github.io/arbeiten/#verachel)
+</div>
+</details>
 
 [Website](https://juri-halveth.github.io/) · [Impressum](https://halveth.de/impressum.html) · [Quellen und Rechte](ASSET-NOTICES.md)
+
+</div>
