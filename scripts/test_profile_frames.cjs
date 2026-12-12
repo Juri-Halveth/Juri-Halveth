@@ -72,11 +72,77 @@ async function check(browser, viewport, failFirst = false) {
   }
 }
 
+// Check painted pixels across document replacement, including the interval
+// before the new DOM contains cards. Playwright routing disables HTTP caching,
+// so this needs a fresh, unrouted context separate from the delayed-image tests.
+async function checkReload(browser) {
+  const page = await browser.newPage({ viewport: { width: 1440, height: 1000 }, colorScheme: 'light' });
+  const session = await page.context().newCDPSession(page);
+  const frames = [];
+  session.on('Page.screencastFrame', ({ data, sessionId }) => {
+    frames.push(data);
+    session.send('Page.screencastFrameAck', { sessionId }).catch(() => {});
+  });
+  const ready = async () => {
+    const cards = page.locator(images);
+    await cards.nth(3).waitFor();
+    await cards.evaluateAll(list => Promise.all(list.map(img => img.decode())));
+    await page.evaluate(() => new Promise(resolve =>
+      requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
+  };
+  try {
+    await page.goto('https://github.com/Juri-Halveth');
+    await ready();
+    const rects = await page.locator(images).evaluateAll(list => list.map(img => {
+      const { x, y, width, height } = img.getBoundingClientRect();
+      return [x, y, width, height].map(Math.round);
+    }));
+    assert.equal(rects.length, 4);
+    await session.send('Page.startScreencast', { format: 'png', everyNthFrame: 1 });
+    for (let i = 0; i < 3; i++) {
+      const start = frames.length;
+      await page.reload();
+      await ready();
+      assert(frames.length > start, 'No browser frame captured during reload');
+    }
+    await session.send('Page.stopScreencast');
+    // Inspect only the four dark SVG interiors in an isolated blank document.
+    await page.goto('about:blank');
+    const blank = await page.evaluate(async ({ frames, rects }) => {
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d', { willReadFrequently: true });
+      for (const [index, data] of frames.entries()) {
+        const image = new Image();
+        image.src = 'data:image/png;base64,' + data;
+        await image.decode();
+        canvas.width = image.width;
+        canvas.height = image.height;
+        ctx.drawImage(image, 0, 0);
+        for (const [card, [x, y, w, h]] of rects.entries()) {
+          const pixels = ctx.getImageData(x, y, w, h).data;
+          let dark = 0;
+          for (let j = 0; j < pixels.length; j += 4) {
+            if (pixels[j + 3] && pixels[j] < 100 && pixels[j + 1] < 100 && pixels[j + 2] < 100) dark++;
+          }
+          // Current artwork has over 90% dark pixels. Allow for font rendering.
+          if (dark < w * h * 0.75) return { index, card };
+        }
+      }
+      return null;
+    }, { frames, rects });
+    assert.equal(blank, null, 'Card disappeared during reload: ' + JSON.stringify(blank));
+    console.log('Three warm reloads,', frames.length, 'captured frames with all four cards');
+  } finally {
+    await page.close();
+  }
+}
+
 async function main() {
   const engine = process.argv[2] || 'chromium';
   assert(['chromium', 'firefox', 'webkit'].includes(engine));
   const browser = await playwright[engine].launch();
   try {
+    if (engine === 'chromium') await checkReload(browser);
     for (const viewport of [{ width: 1440, height: 1000 }, { width: 390, height: 844 }]) {
       await check(browser, viewport);
       await check(browser, viewport, true);
