@@ -63,10 +63,17 @@ def render(data,lang):
         entries.append(
             f'<a href="{html.escape(card["url"])}" aria-label="{html.escape(label)}">'
             f'<img src="{image}" alt=" " width="{CARD_WIDTH}" height="{CARD_HEIGHT}" /></a>'
-            f"<br>[{copy['code']}]({card['code']}) · [{check_label}]({card['check']})"
+            f'<br /><a href="{html.escape(card["code"])}">{html.escape(copy["code"])}</a> · '
+            f'<a href="{html.escape(card["check"])}">{html.escape(check_label)}</a>'
         )
+    # Keep both link rows on their baselines even if one SVG fails to decode.
+    rows = []
+    for section, cell, pair in [('thead', 'th', entries[:2]), ('tbody', 'td', entries[2:])]:
+        rows.append(f'<{section}><tr>')
+        rows.extend(f'<{cell} valign="bottom">{entry}</{cell}>' for entry in pair)
+        rows.append(f'</tr></{section}>')
     lines=[LANGUAGE_LINKS,'','# Halveth','',copy['tagline'],'',f"## {copy['heading']}",'',
-        '| '+entries[0]+' | '+entries[1]+' |','| --- | --- |','| '+entries[2]+' | '+entries[3]+' |','',
+        '<table>', *rows, '</table>', '',
         f"## {copy['more']}",'',f"| | {copy['purpose']} | {copy['links']} |",'| --- | --- | --- |']
     localized={e['id']:e for e in copy['experiments']}
     for experiment in data['experiments']:

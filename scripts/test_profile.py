@@ -132,6 +132,7 @@ class ProfileEntryTests(unittest.TestCase):
     def test_card_loading_contract_in_each_language(self):
         for name in ENTRIES:
             for old, new, error in (
+                ('valign="bottom"', 'valign="middle"', 'Keep project links aligned'),
                 ('alt=" "', 'alt="Preview"', 'Linked fallback text'),
                 ('alt=" "', 'alt=""', 'Linked fallback text'),
                 ('alt=" "', '', 'Linked fallback text'),

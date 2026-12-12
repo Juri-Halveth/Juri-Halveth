@@ -91,16 +91,21 @@ def check_profile(root=ROOT):
         if text.count('# Halveth') != 1 or re.search(r'\b(?:Juri|Юри|HALVETH)\b', visible_text):
             raise ValueError(f'One Halveth heading without a personal name required in {name}')
         lang = {'README.md': 'de', 'README.en.md': 'en', 'README.ru.md': 'ru'}[name]
-        # Match the generated fragments, including the link name read by assistive technology.
-        fragments = re.findall(r'<a [^>]+><img [^>]+/></a>', text)
-        cards = [ET.fromstring(fragment) for fragment in fragments]
+        table = re.search(r'<table>.*?</table>', text, re.S)
+        if not table:
+            raise ValueError(f'Missing project table in {name}')
+        cells = ET.fromstring(table.group()).findall('./*/tr/*')
+        if any(cell.get('valign') != 'bottom' or len(cell.findall('a')) != 3 for cell in cells):
+            raise ValueError(f'Keep project links aligned in {name}')
+        cards = [cell.find('a') for cell in cells]
         expected_images = [f'assets/profile-{card}.{lang}.svg' for card in CARD_IDS]
-        if ([a[0].get('src') for a in cards] != expected_images
+        if (any(a.find('img') is None for a in cards)
+                or [a.find('img').get('src') for a in cards] != expected_images
                 or [a.get('href') for a in cards] != list(CARD_ROUTES)
                 or text.count('assets/profile-') != len(CARD_IDS)):
             raise ValueError(f'Four reviewed project routes required in {name}')
         for link, image in zip(cards, expected_images):
-            img = link[0]
+            img = link.find('img')
             if img.get('alt') != ' ':
                 raise ValueError(f'Linked fallback text or missing space in {name}')
             if not link.get('aria-label', '').strip():
