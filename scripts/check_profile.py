@@ -83,6 +83,7 @@ def check_profile(root=ROOT):
             raise ValueError(f'Missing profile entry: {name}')
         text = path.read_text(encoding='utf-8')
         visible_text = re.sub(r'\]\([^)]*\)', ']', text)
+        visible_text = re.sub(r' href="[^"]*"', '', visible_text)
         if re.search(r'\b(?:SCARLET|ENDECK|FORTUNA|TRIAD)\b', visible_text, re.I):
             raise ValueError(f'Functional public labels required in {name}')
         if re.search(r'CLAIMED|CISSP|ISTQB|OSCE|open-research-branches|xai-40m', text, re.I):
@@ -90,18 +91,27 @@ def check_profile(root=ROOT):
         if text.count('# Halveth') != 1 or re.search(r'\b(?:Juri|Юри|HALVETH)\b', visible_text):
             raise ValueError(f'One Halveth heading without a personal name required in {name}')
         lang = {'README.md': 'de', 'README.en.md': 'en', 'README.ru.md': 'ru'}[name]
-        cards = re.findall(r'\[!\[([^\]]+)\]\((assets/profile-[^)]*\.svg)\)\]\((https://[^)]+)\)', text)
+        # Match the generated fragments, including the link name read by assistive technology.
+        fragments = re.findall(r'<a [^>]+><img [^>]+/></a>', text)
+        cards = [ET.fromstring(fragment) for fragment in fragments]
         expected_images = [f'assets/profile-{card}.{lang}.svg' for card in CARD_IDS]
-        expected_urls = list(CARD_ROUTES)
-        if [image for _, image, _ in cards] != expected_images or [url for _, _, url in cards] != expected_urls:
+        if ([a[0].get('src') for a in cards] != expected_images
+                or [a.get('href') for a in cards] != list(CARD_ROUTES)
+                or text.count('assets/profile-') != len(CARD_IDS)):
             raise ValueError(f'Four reviewed project routes required in {name}')
-        for alt, image, _ in cards:
-            if not alt.strip():
+        for link, image in zip(cards, expected_images):
+            img = link[0]
+            if img.get('alt') != ' ':
+                raise ValueError(f'Linked fallback text or missing space in {name}')
+            if not link.get('aria-label', '').strip():
                 raise ValueError(f'Accessible card description required in {name}')
             image_path = root / image
             if not image_path.is_file():
                 raise ValueError(f'Missing profile card in {name}')
             svg = ET.fromstring(image_path.read_text(encoding='utf-8'))
+            sizes = [img.get(key, '') for key in ('width', 'height')]
+            if sizes != [svg.get('width'), svg.get('height')] or not all(s.isdigit() and int(s) > 0 for s in sizes):
+                raise ValueError(f'Reserve the SVG dimensions in {name}')
             for element in svg.iter():
                 if element.tag.rsplit('}', 1)[-1] in ('script', 'foreignObject'):
                     raise ValueError(f'Active profile card content in {name}')

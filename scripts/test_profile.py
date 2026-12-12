@@ -129,6 +129,24 @@ class ProfileEntryTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'Four reviewed project routes'):
                     check_profile(root)
 
+    def test_card_loading_contract_in_each_language(self):
+        for name in ENTRIES:
+            for old, new, error in (
+                ('alt=" "', 'alt="Preview"', 'Linked fallback text'),
+                ('alt=" "', 'alt=""', 'Linked fallback text'),
+                ('alt=" "', '', 'Linked fallback text'),
+                ('aria-label="', 'title="', 'Accessible card description'),
+                ('width="440"', '', 'Reserve the SVG dimensions'),
+                ('height="240"', 'height="241"', 'Reserve the SVG dimensions'),
+            ):
+                with self.subTest(name=name, mutation=new), presentation_fixture() as root:
+                    path = root / name
+                    text = path.read_text(encoding='utf-8')
+                    self.assertIn(old, text)
+                    path.write_text(text.replace(old, new, 1), encoding='utf-8')
+                    with self.assertRaisesRegex(ValueError, error):
+                        check_profile(root)
+
     def test_missing_local_attribution_document_is_rejected(self):
         with presentation_fixture() as root:
             (root / 'ASSET-NOTICES.md').unlink()
