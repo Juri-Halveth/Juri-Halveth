@@ -129,6 +129,16 @@ class ProfileEntryTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'Four reviewed project routes'):
                     check_profile(root)
 
+    def test_public_contact_and_fold(self):
+        for name in ENTRIES:
+            with self.subTest(name=name):
+                page = (ROOT / name).read_text(encoding='utf-8')
+                front, more = page.split('<details>')
+                self.assertEqual(front.count('<img '), 5)
+                self.assertEqual(more.count('<img '), 4)
+                self.assertEqual(page.count('mailto:'), 1)
+                self.assertIn('href="mailto:info@halveth.de">info@halveth.de</a>', front)
+
     def test_card_loading_contract_in_each_language(self):
         for name in ENTRIES:
             for old, new, error in (

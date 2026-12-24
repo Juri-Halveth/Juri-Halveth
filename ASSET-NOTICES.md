@@ -36,7 +36,7 @@ third-party or upstream material. The linked projects have their own path and
 version terms. Earlier effective permissions remain intact.
 
 For a separately agreed commercial implementation, support or rights request,
-identify the exact work, revision and intended use at **security@halveth.de**.
+identify the exact work, revision and intended use at **info@halveth.de**.
 Access, download, a fork, a link or silence creates no payment obligation.
 
 ## Statische Projektkarten · 4. Dezember 2026
