@@ -7,6 +7,7 @@ const playwright = require('playwright');
 const images = '.markdown-body img[src*="/assets/"]';
 const assets = /\/assets\/(?:halveth-mark|profile-[a-z]+|link-[a-z]+)\.de\.svg(?:\?|$)/;
 const imageCount = 9;
+const frontCount = 5; // Banner and four main projects are visible before expanding.
 
 async function check(browser, viewport, failFirst = false) {
   const page = await browser.newPage({ viewport, locale: 'de-DE' });
@@ -23,7 +24,7 @@ async function check(browser, viewport, failFirst = false) {
       requestAnimationFrame(function tick() {
         const cards = [...document.querySelectorAll(selector)];
         const next = document.querySelector('.markdown-body summary');
-        if (cards.length === count && next) {
+        if (cards.length === count && next?.closest('details[open]')) {
           const article = next.closest('.markdown-body');
           const origin = article.getBoundingClientRect();
           // Include the banner, all eight targets and the persistent footer links.
@@ -40,6 +41,9 @@ async function check(browser, viewport, failFirst = false) {
 
     await page.goto('https://github.com/Juri-Halveth', { waitUntil: 'domcontentloaded' });
     const cards = page.locator(images);
+    await cards.nth(frontCount - 1).waitFor();
+    assert.equal(await page.locator(images + ':visible').count(), frontCount);
+    await page.locator('.markdown-body summary').click();
     await cards.nth(imageCount - 1).scrollIntoViewIfNeeded();
     await page.waitForFunction(() => window.cardFrames.length >= 2);
     assert.equal(gates.size, imageCount, 'Expected all profile images to be pending');
@@ -59,13 +63,14 @@ async function check(browser, viewport, failFirst = false) {
     }
     const frames = await page.evaluate(() => window.cardFrames);
     const last = frames.at(-1);
-    assert.equal(last.length, (imageCount + 6 + 1) * 4);
+    assert.equal(last.length, (imageCount + 7 + 1) * 4);
     // Compare the starts of the first two project links in the actual wrapper.
     const cols = await cards.evaluateAll(list => list.slice(1, 3).map(i => i.getBoundingClientRect().left));
     assert.equal(Math.abs(cols[1] - cols[0]) < 1, viewport.width === 390);
     assert(await page.locator('.markdown-body').first().evaluate(el => el.scrollWidth <= el.clientWidth + 1));
-    await page.locator('.markdown-body summary').click();
     assert.equal(await page.locator('.markdown-body details[open] li').count(), 8);
+    await page.locator('.markdown-body summary').click();
+    assert.equal(await page.locator(images + ':visible').count(), frontCount);
     for (const frame of frames) {
       assert.equal(frame.length, last.length);
       assert(frame.every((v, i) => Math.abs(v - last[i]) <= 1),
@@ -90,8 +95,8 @@ async function checkReload(browser) {
     session.send('Page.screencastFrameAck', { sessionId }).catch(() => {});
   });
   const ready = async () => {
-    const cards = page.locator(images);
-    await cards.nth(imageCount - 1).waitFor();
+    const cards = page.locator(images + ':visible');
+    await cards.nth(frontCount - 1).waitFor();
     await cards.evaluateAll(list => Promise.all(list.map(img => img.decode())));
     await page.evaluate(() => new Promise(resolve =>
       requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
@@ -99,11 +104,11 @@ async function checkReload(browser) {
   try {
     await page.goto('https://github.com/Juri-Halveth');
     await ready();
-    const rects = await page.locator(images).evaluateAll(list => list.map(img => {
+    const rects = await page.locator(images + ':visible').evaluateAll(list => list.map(img => {
       const { x, y, width, height } = img.getBoundingClientRect();
       return [x, y, width, height].map(Math.round);
     }));
-    assert.equal(rects.length, imageCount);
+    assert.equal(rects.length, frontCount);
     assert(rects.every(([x, y, w, h]) => x >= 0 && y >= 0 && x + w <= 1440 && y + h <= 1180));
     await session.send('Page.startScreencast', { format: 'png', everyNthFrame: 1 });
     for (let i = 0; i < 3; i++) {
@@ -113,7 +118,7 @@ async function checkReload(browser) {
       assert(frames.length > start, 'No browser frame captured during reload');
     }
     await session.send('Page.stopScreencast');
-    // Inspect the nine dark SVG interiors in an isolated blank document.
+    // Inspect the five initially visible dark SVG interiors in an isolated blank document.
     await page.goto('about:blank');
     const blank = await page.evaluate(async ({ frames, rects }) => {
       const canvas = document.createElement('canvas');
@@ -138,7 +143,7 @@ async function checkReload(browser) {
       return null;
     }, { frames, rects });
     assert.equal(blank, null, 'Card disappeared during reload: ' + JSON.stringify(blank));
-    console.log('Three warm reloads,', frames.length, 'captured frames with all nine illustrations');
+    console.log('Three warm reloads,', frames.length, 'captured frames with all five visible illustrations');
   } finally {
     await page.close();
   }
