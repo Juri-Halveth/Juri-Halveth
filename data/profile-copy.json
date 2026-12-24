@@ -80,7 +80,8 @@
     "de": {
       "tagline": "Code · Modelle · Experimente",
       "verachelWork": "Webdesign & Social Media",
-      "more": "Code, Tests und Quellen",
+      "intro": "Ich entwickle mit KI-Unterstützung Lernangebote, interaktive Modelle und lokale Werkzeuge. Mit Nova findest du Quellen auf deinem Rechner wieder. Im Lernstudio kannst du direkt im Browser üben.",
+      "more": "Weitere Projekte, Code und Tests",
       "site": "Website",
       "legal": "Impressum",
       "sources": "Quellen und Rechte",
@@ -155,7 +156,8 @@
     "en": {
       "tagline": "Code · Models · Experiments",
       "verachelWork": "Web design & social media",
-      "more": "Code, tests and sources",
+      "intro": "I build learning tools, interactive models and local software with AI assistance. Nova helps you find sources on your computer. Lernstudio lets you practise in your browser.",
+      "more": "More projects, code and tests",
       "site": "Website",
       "legal": "Legal notice",
       "sources": "Sources and rights",
@@ -230,7 +232,8 @@
     "ru": {
       "tagline": "Код · Модели · Эксперименты",
       "verachelWork": "Веб-дизайн и соцсети",
-      "more": "Код, тесты и источники",
+      "intro": "Я создаю учебные материалы, интерактивные модели и программы с помощью ИИ. Nova помогает найти источники на компьютере, а в Lernstudio можно выполнять задания прямо в браузере.",
+      "more": "Другие проекты, код и тесты",
       "site": "Сайт",
       "legal": "Правовая информация",
       "sources": "Источники и права",
