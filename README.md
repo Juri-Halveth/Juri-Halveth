@@ -3,12 +3,12 @@
 <h1 align="center"><a href="https://juri-halveth.github.io/" aria-label="Halveth · Code · Modelle · Experimente"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/halveth-mark.de.svg?v=20e4fa762be3" alt="" align="middle" width="790" height="144" /></a></h1>
 
 <p align="center">
-Ich entwickle mit KI-Unterstützung Lernangebote, interaktive Modelle und lokale Werkzeuge. Mit Nova findest du Quellen auf deinem Rechner wieder. Im Lernstudio kannst du direkt im Browser üben.
+Unter Halveth entwickle ich mit KI-Unterstützung Modelle und Experimente. LUCINETA macht sie im Browser zugänglich. LUCINET hilft, Quellen lokal wiederzufinden.
 </p>
 
 <p align="center">
-<a href="https://juri-halveth.github.io/console-only/" aria-label="Korridot — Abläufe in 3D erkunden. Browser + lokal."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-korridot.de.svg?v=3e0f64745dbc" alt="" align="middle" width="392" height="206" /></a> <a href="https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment" aria-label="Forschungslabor — Regeln ändern, Folgen prüfen. Browser + Code."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-research.de.svg?v=17970a36fa78" alt="" align="middle" width="392" height="206" /></a><br />
-<a href="https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen" aria-label="Nova — Quellen wiederfinden. Lokales Werkzeug."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-nova.de.svg?v=a29821771430" alt="" align="middle" width="392" height="206" /></a> <a href="https://gratis-lernen.de/#home" aria-label="Lernstudio — Programmieren lernen. Im Browser."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-learning.de.svg?v=9d60cac16631" alt="" align="middle" width="392" height="206" /></a>
+<a href="https://juri-halveth.github.io/console-only/" aria-label="Abläufe — Abläufe in 3D erkunden. Browser + lokal."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-korridot.de.svg?v=6577e0c0da42" alt="" align="middle" width="392" height="206" /></a> <a href="https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment" aria-label="Forschungslabor — Regeln ändern, Folgen prüfen. Browser + Code."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-research.de.svg?v=17970a36fa78" alt="" align="middle" width="392" height="206" /></a><br />
+<a href="https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen" aria-label="LUCINET — Quellen wiederfinden. Lokales Werkzeug."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-nova.de.svg?v=2c155954eb13" alt="" align="middle" width="392" height="206" /></a> <a href="https://gratis-lernen.de/#home" aria-label="Lernstudio — Programmieren lernen. Im Browser."><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/profile-learning.de.svg?v=9d60cac16631" alt="" align="middle" width="392" height="206" /></a>
 </p>
 
 <div align="center">
@@ -19,19 +19,19 @@ Ich entwickle mit KI-Unterstützung Lernangebote, interaktive Modelle und lokale
 
 <p align="center">
 <a href="https://juri-halveth.github.io/halveth-field-difference-lab/" aria-label="Field Difference Lab — Bewegungen vergleichen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-field.de.svg?v=a6fea45a0274" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/halveth-scarlet/" aria-label="Zustandsraum — Textvarianten testen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-state.de.svg?v=5343cc8d0424" alt="" align="middle" width="392" height="84" /></a><br />
-<a href="https://lucineta.de/quantus/" aria-label="Lucineta-Station — Quantus-Blöcke erkunden"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-station.de.svg?v=51d0c955ce12" alt="" align="middle" width="392" height="84" /></a> <a href="https://verachel.de/" aria-label="VERACHEL — Webdesign &amp; Social Media"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-verachel.de.svg?v=f7b2e7f87e37" alt="" align="middle" width="392" height="84" /></a>
+<a href="https://lucineta.de/quantus/" aria-label="Lucineta-Station — Quantus-Blöcke erkunden"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-station.de.svg?v=51d0c955ce12" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/arbeiten/#gegenprobe" aria-label="Gegenprobe — Drei Meldungen vergleichen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-review.de.svg?v=68e03def47eb" alt="" align="middle" width="392" height="84" /></a>
 </p>
 
 <div align="left">
 
-- [Korridot](https://juri-halveth.github.io/console-only/) · [Code](https://github.com/Juri-Halveth/console-only) · [Tests](https://github.com/Juri-Halveth/console-only/tree/main/tests)
+- [Abläufe](https://juri-halveth.github.io/console-only/) · [Code](https://github.com/Juri-Halveth/console-only) · [Tests](https://github.com/Juri-Halveth/console-only/tree/main/tests)
 - [Forschungslabor](https://juri-halveth.github.io/halveth-forschungslabor/index.html#experiment) · [Code](https://github.com/Juri-Halveth/halveth-forschungslabor) · [Tests](https://github.com/Juri-Halveth/halveth-forschungslabor/blob/main/branches/encounter-systems/model.test.mjs)
-- [Nova](https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen) · [Code](https://github.com/Juri-Halveth/lucinet-seedspace) · [Tests](https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests)
+- [LUCINET](https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen) · [Code](https://github.com/Juri-Halveth/lucinet-seedspace) · [Tests](https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests)
 - [Lernstudio](https://gratis-lernen.de/#home) · [Code](https://github.com/Juri-Halveth/lernstudio) · [Prüfung](https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen)
 - [Field Difference Lab](https://juri-halveth.github.io/halveth-field-difference-lab/) · [Code](https://github.com/Juri-Halveth/halveth-field-difference-lab) · [Modelltests](https://github.com/Juri-Halveth/halveth-field-difference-lab/blob/main/physics.test.mjs)
 - [Zustandsraum](https://juri-halveth.github.io/halveth-scarlet/) · [Code](https://github.com/Juri-Halveth/halveth-scarlet) · [Funktionen](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md)
 - [Lucineta-Station](https://lucineta.de/quantus/) · [Code](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Prüfsummen](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt)
-- [VERACHEL](https://verachel.de/) · [Projektbeitrag ansehen](https://juri-halveth.github.io/arbeiten/#verachel)
+- [Gegenprobe](https://juri-halveth.github.io/arbeiten/#gegenprobe) · [Code](https://github.com/Juri-Halveth/Juri-Halveth.github.io/blob/main/gegenprobe.js)
 
 </div>
 </details>

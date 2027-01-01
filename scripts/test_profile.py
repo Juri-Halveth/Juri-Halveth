@@ -4,7 +4,7 @@ import shutil
 import tempfile
 import unittest
 from contextlib import contextmanager
-from check_profile import check_profile, ENTRIES, ROOT, GATEWAY_IMAGE, CARD_ROUTES
+from check_profile import check_profile, ENTRIES, ROOT, GATEWAY_IMAGE, CARD_ROUTES, PRIMARY_ENTRIES
 
 
 @contextmanager
@@ -167,11 +167,12 @@ class ProfileEntryTests(unittest.TestCase):
                 path = root / name
                 original = path.read_text(encoding='utf-8')
                 self.assertEqual(original.count('<img '), 9)
-                self.assertIn('[VERACHEL](https://verachel.de/)', original)
-                path.write_text(original.replace('[VERACHEL](https://verachel.de/)', 'VERACHEL'), encoding='utf-8')
+                target = f']({PRIMARY_ENTRIES[name]}arbeiten/#gegenprobe)'
+                self.assertIn(target, original)
+                path.write_text(original.replace(target, 'Missing'), encoding='utf-8')
                 with self.assertRaisesRegex(ValueError, 'Missing text navigation'):
                     check_profile(root)
-                path.write_text(original.replace('aria-label="VERACHEL', 'aria-label="Nova'), encoding='utf-8')
+                path.write_text(original.replace('aria-label="', 'aria-label="Unrelated '), encoding='utf-8')
                 with self.assertRaisesRegex(ValueError, 'Accessible card description'):
                     check_profile(root)
 

@@ -182,10 +182,11 @@ SYMBOLS = {
         """<path d="M0-21L18-11V10L0 21L-18 10V-11ZM-18-11L0 0L18-11M0 0V21"/>
 <path d="M-9-5L0-11L8-6L0 0Z" fill="currentColor"/><circle r="2.6" fill="currentColor"/>""",
     ),
-    'verachel': (
-        '#ffb5d3',
-        """<path d="M0 16Q-26 9-18-13Q-4-10 0 8Q4-10 18-13Q26 9 0 16Z" fill="url(#glass)"/>
-<path d="M-6-10Q-4-16 0-20Q4-16 6-10M-22 10Q-16 20 0 20Q16 20 22 10"/>""",
+    'review': (
+        '#ffd58c',
+        """<path d="M-17-15L0 15L17-15ZM0-15V15" stroke-opacity=".65"/>
+<g fill="currentColor"><circle cx="-17" cy="-15" r="3"/><circle cy="-15" r="3"/><circle cx="17" cy="-15" r="3"/></g>
+<circle cy="13" r="9" fill="#121d35"/><path d="M-4 13L-1 16L5 10"/>""",
     ),
 }
 
