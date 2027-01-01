@@ -19,7 +19,7 @@
 
 <p align="center">
 <a href="https://juri-halveth.github.io/halveth-field-difference-lab/" aria-label="Field Difference Lab — Сравнение движений"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-field.ru.svg?v=7f66f60056ea" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/halveth-scarlet/" aria-label="Пространство состояний — Варианты текста"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-state.ru.svg?v=b647399a54fe" alt="" align="middle" width="392" height="84" /></a><br />
-<a href="https://lucineta.de/quantus/" aria-label="Станция Lucineta — Блоки Quantus"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-station.ru.svg?v=7bf5c17d5eec" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/ru/arbeiten/#gegenprobe" aria-label="Сверка — Сравнить три сообщения"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-review.ru.svg?v=e153cef6dec7" alt="" align="middle" width="392" height="84" /></a>
+<a href="https://juri-halveth.github.io/netzlabor/" aria-label="Станция Lucineta — Сравнить QBQ и GNR"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-station.ru.svg?v=a21017b269bd" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/ru/arbeiten/#gegenprobe" aria-label="Сверка — Сравнить три сообщения"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-review.ru.svg?v=e153cef6dec7" alt="" align="middle" width="392" height="84" /></a>
 </p>
 
 <div align="left">
@@ -30,7 +30,7 @@
 - [Учебная студия](https://gratis-lernen.de/#home) · [Код](https://github.com/Juri-Halveth/lernstudio) · [Проверка](https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen)
 - [Field Difference Lab](https://juri-halveth.github.io/halveth-field-difference-lab/) · [Код](https://github.com/Juri-Halveth/halveth-field-difference-lab) · [Тесты модели](https://github.com/Juri-Halveth/halveth-field-difference-lab/blob/main/physics.test.mjs)
 - [Пространство состояний](https://juri-halveth.github.io/halveth-scarlet/) · [Код](https://github.com/Juri-Halveth/halveth-scarlet) · [Функции](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md)
-- [Станция Lucineta](https://lucineta.de/quantus/) · [Код](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Контрольные суммы](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt)
+- [Станция Lucineta](https://juri-halveth.github.io/netzlabor/) · [Код](https://juri-halveth.github.io/netzlabor/download/lucineta.rs) · [Контрольные суммы](https://juri-halveth.github.io/netzlabor/download/SHA256SUMS.txt)
 - [Сверка](https://juri-halveth.github.io/ru/arbeiten/#gegenprobe) · [Код](https://github.com/Juri-Halveth/Juri-Halveth.github.io/blob/main/gegenprobe.js)
 
 </div>
