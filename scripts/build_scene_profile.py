@@ -79,13 +79,12 @@ def render(data, lang, outputs):
         sources.append(
             f'[{row["name"]}]({experiment["url"]}) · [{copy["code"]}]({experiment["code"]}) · [{row["label"]}]({experiment["check"]})'
         )
-    work_url = f'{BASE}{copy["prefix"]}arbeiten/#verachel'
-    image = f'assets/link-verachel.{lang}.svg'
-    outputs[image] = strip_svg('verachel', 'VERACHEL', copy['verachelWork'])
-    strips.append(
-        image_link('https://verachel.de/', 'VERACHEL — ' + copy['verachelWork'], image, STRIP, outputs[image])
-    )
-    sources.append(f'[VERACHEL](https://verachel.de/) · [{copy["contribution"]}]({work_url})')
+    work_url = f'{BASE}{copy["prefix"]}arbeiten/#gegenprobe'
+    image = f'assets/link-review.{lang}.svg'
+    title, purpose = copy["reviewTitle"], copy["reviewCaption"]
+    outputs[image] = strip_svg('review', title, purpose)
+    strips.append(image_link(work_url, title + ' — ' + purpose, image, STRIP, outputs[image]))
+    sources.append(f'[{title}]({work_url}) · [{copy["code"]}](https://github.com/Juri-Halveth/Juri-Halveth.github.io/blob/main/gegenprobe.js)')
     lines.extend(
         [
             '<div align="center">',

@@ -4,7 +4,7 @@
   "cards": [
     {
       "id": "korridot",
-      "title": "Korridot",
+      "title": "Abläufe",
       "url": "https://juri-halveth.github.io/console-only/",
       "code": "https://github.com/Juri-Halveth/console-only",
       "check": "https://github.com/Juri-Halveth/console-only/tree/main/tests",
@@ -31,7 +31,7 @@
     },
     {
       "id": "nova",
-      "title": "Nova",
+      "title": "LUCINET",
       "url": "https://github.com/Juri-Halveth/lucinet-seedspace#in-einer-minute-anfangen",
       "code": "https://github.com/Juri-Halveth/lucinet-seedspace",
       "check": "https://github.com/Juri-Halveth/lucinet-seedspace/tree/main/nova/tests",
@@ -79,8 +79,7 @@
   "languages": {
     "de": {
       "tagline": "Code · Modelle · Experimente",
-      "verachelWork": "Webdesign & Social Media",
-      "intro": "Ich entwickle mit KI-Unterstützung Lernangebote, interaktive Modelle und lokale Werkzeuge. Mit Nova findest du Quellen auf deinem Rechner wieder. Im Lernstudio kannst du direkt im Browser üben.",
+      "intro": "Unter Halveth entwickle ich mit KI-Unterstützung Modelle und Experimente. LUCINETA macht sie im Browser zugänglich. LUCINET hilft, Quellen lokal wiederzufinden.",
       "more": "Weitere Projekte, Code und Tests",
       "site": "Website",
       "legal": "Impressum",
@@ -92,7 +91,7 @@
       "cards": [
         {
           "id": "korridot",
-          "title": "Korridot",
+          "title": "Abläufe",
           "description": [
             "Softwareläufe aufzeichnen.",
             "Ereignisse räumlich erkunden."
@@ -112,7 +111,7 @@
         },
         {
           "id": "nova",
-          "title": "Nova",
+          "title": "LUCINET",
           "description": [
             "Quellen wiederfinden.",
             "Korrekturen und Arbeit fortsetzen."
@@ -151,12 +150,12 @@
           "label": "Prüfsummen"
         }
       ],
-      "contribution": "Projektbeitrag ansehen"
+      "reviewTitle": "Gegenprobe",
+      "reviewCaption": "Drei Meldungen vergleichen"
     },
     "en": {
       "tagline": "Code · Models · Experiments",
-      "verachelWork": "Web design & social media",
-      "intro": "I build learning tools, interactive models and local software with AI assistance. Nova helps you find sources on your computer. Lernstudio lets you practise in your browser.",
+      "intro": "I build models and experiments with AI assistance under Halveth. LUCINETA brings them to the browser. LUCINET helps find sources on your computer.",
       "more": "More projects, code and tests",
       "site": "Website",
       "legal": "Legal notice",
@@ -168,7 +167,7 @@
       "cards": [
         {
           "id": "korridot",
-          "title": "Korridot",
+          "title": "Traces",
           "description": [
             "Record software runs.",
             "Explore events in space."
@@ -188,7 +187,7 @@
         },
         {
           "id": "nova",
-          "title": "Nova",
+          "title": "LUCINET",
           "description": [
             "Find sources again.",
             "Keep corrections and continue work."
@@ -227,12 +226,12 @@
           "label": "Checksums"
         }
       ],
-      "contribution": "View project contribution"
+      "reviewTitle": "Cross-check",
+      "reviewCaption": "Compare three reports"
     },
     "ru": {
       "tagline": "Код · Модели · Эксперименты",
-      "verachelWork": "Веб-дизайн и соцсети",
-      "intro": "Я создаю учебные материалы, интерактивные модели и программы с помощью ИИ. Nova помогает найти источники на компьютере, а в Lernstudio можно выполнять задания прямо в браузере.",
+      "intro": "В рамках Halveth я разрабатываю модели и эксперименты с помощью ИИ. LUCINETA позволяет изучать их в браузере. LUCINET помогает находить материалы на компьютере.",
       "more": "Другие проекты, код и тесты",
       "site": "Сайт",
       "legal": "Правовая информация",
@@ -244,7 +243,7 @@
       "cards": [
         {
           "id": "korridot",
-          "title": "Korridot",
+          "title": "Процессы",
           "description": [
             "Записывать работу программ.",
             "Исследовать события в пространстве."
@@ -264,7 +263,7 @@
         },
         {
           "id": "nova",
-          "title": "Nova",
+          "title": "LUCINET",
           "description": [
             "Снова находить источники.",
             "Сохранять исправления и продолжать."
@@ -303,7 +302,8 @@
           "label": "Контрольные суммы"
         }
       ],
-      "contribution": "Моя работа над проектом"
+      "reviewTitle": "Сверка",
+      "reviewCaption": "Сравнить три сообщения"
     }
   }
 }

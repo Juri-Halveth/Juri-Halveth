@@ -95,8 +95,8 @@ def check_profile(root=ROOT):
         lang = {'README.md': 'de', 'README.en.md': 'en', 'README.ru.md': 'ru'}[name]
         images = [f'assets/halveth-mark.{lang}.svg']
         images.extend(f'assets/profile-{card}.{lang}.svg' for card in CARD_IDS)
-        images.extend(f'assets/link-{key}.{lang}.svg' for key in ('field', 'state', 'station', 'verachel'))
-        urls = [PRIMARY_ENTRIES[name], *CARD_ROUTES, *EXPERIMENT_ROUTES, 'https://verachel.de/']
+        images.extend(f'assets/link-{key}.{lang}.svg' for key in ('field', 'state', 'station', 'review'))
+        urls = [PRIMARY_ENTRIES[name], *CARD_ROUTES, *EXPERIMENT_ROUTES, PRIMARY_ENTRIES[name] + 'arbeiten/#gegenprobe']
         anchors = [ET.fromstring(a) for a in re.findall(r'<a [^>]*><img [^>]*/></a>', text)]
         if (text.count('<img ') != len(images) or [a.get('href') for a in anchors] != urls
                 or any(a[0].get('src', '').partition('?')[0] != CARD_BASE + file

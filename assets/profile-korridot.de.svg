@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="392" height="206" viewBox="0 0 392 206" role="img" aria-labelledby="title description" color="#d5bbff" font-family="Segoe UI,Arial,sans-serif">
-<title id="title">Korridot</title><desc id="description">Softwareläufe aufzeichnen. Ereignisse räumlich erkunden. Browser + lokal Bash, Python, JavaScript</desc>
+<title id="title">Abläufe</title><desc id="description">Softwareläufe aufzeichnen. Ereignisse räumlich erkunden. Browser + lokal Bash, Python, JavaScript</desc>
 <defs>
 <linearGradient id="night" x2="0" y2="1"><stop stop-color="#211740"/><stop offset="1" stop-color="#0b101e"/></linearGradient>
 <radialGradient id="glow"><stop stop-color="#d5bbff" stop-opacity=".65"/><stop offset=".48" stop-color="#d5bbff" stop-opacity=".21"/><stop offset="1" stop-color="#d5bbff" stop-opacity="0"/></radialGradient>
@@ -27,7 +27,7 @@
 <path transform="translate(65 75) scale(0.9)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/><path transform="translate(113 29) scale(0.7)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/><path transform="translate(269 27) scale(0.85)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/><path transform="translate(311 78) scale(0.65)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/><path transform="translate(106 99) scale(0.58)" d="M0 -6Q.6 -.7 5 0Q.6 .7 0 6Q-.6 .7 -5 0Q-.6 -.7 0 -6" fill="currentColor"/>
 <path d="M355 34L367 22M355 22H367V34" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <g text-anchor="middle">
-<text x="196" y="146" font-size="29" font-weight="650" fill="#f7f9ff">Korridot</text>
+<text x="196" y="146" font-size="29" font-weight="650" fill="#f7f9ff">Abläufe</text>
 <text x="196" y="178" font-size="18" fill="currentColor">Abläufe in 3D erkunden</text>
 </g>
 </g></svg>

@@ -49,4 +49,4 @@ Die angegebenen Sprachen beziehen sich auf die verlinkten Arbeitsbestände. Die 
 
 Jede Sprachfassung enthält eine Wortmarke, vier große Projektkarten und vier kompakte Projektlinks. Die statischen SVGs entstehen aus den Texten in `data/profile-copy.json` und den Vektorzeichnungen in `scripts/profile_art.py`. Der bestehende Builder `scripts/build_scene_profile.py` erzeugt daraus die drei Profile und alle 27 Grafiken. Die Motive kennzeichnen die Themen der Projekte. Die Dokumentation der früheren Fassungen bleibt erhalten.
 
-Alle acht Ziele sind auch über die aufklappbare Textliste erreichbar. Dort stehen Quellcode, Tests und die Angaben zum Beitrag für VERACHEL. Die Illustrationen laden keine externen Ressourcen.
+Alle acht Ziele sind auch über die aufklappbare Textliste erreichbar. Dort stehen Quellcode, Tests und der Quellcode der Gegenprobe. Die Illustrationen laden keine externen Ressourcen.
