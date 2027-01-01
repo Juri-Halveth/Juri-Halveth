@@ -71,9 +71,9 @@
     },
     {
       "id": "station",
-      "url": "https://lucineta.de/quantus/",
-      "code": "https://lucineta.de/quantus/lucineta-blockraum-source.zip",
-      "check": "https://lucineta.de/quantus/blockraum-SHA256SUMS.txt"
+      "url": "https://juri-halveth.github.io/netzlabor/",
+      "code": "https://juri-halveth.github.io/netzlabor/download/lucineta.rs",
+      "check": "https://juri-halveth.github.io/netzlabor/download/SHA256SUMS.txt"
     }
   ],
   "languages": {
@@ -146,7 +146,7 @@
         {
           "id": "station",
           "name": "Lucineta-Station",
-          "purpose": "Quantus-Blöcke erkunden",
+          "purpose": "QBQ und GNR vergleichen",
           "label": "Prüfsummen"
         }
       ],
@@ -222,7 +222,7 @@
         {
           "id": "station",
           "name": "Lucineta station",
-          "purpose": "Explore Quantus blocks",
+          "purpose": "Compare QBQ and GNR",
           "label": "Checksums"
         }
       ],
@@ -298,7 +298,7 @@
         {
           "id": "station",
           "name": "Станция Lucineta",
-          "purpose": "Блоки Quantus",
+          "purpose": "Сравнить QBQ и GNR",
           "label": "Контрольные суммы"
         }
       ],

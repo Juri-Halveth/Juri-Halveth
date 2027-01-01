@@ -26,7 +26,7 @@ CARD_ROUTES = (
 EXPERIMENT_ROUTES = (
     'https://juri-halveth.github.io/halveth-field-difference-lab/',
     'https://juri-halveth.github.io/halveth-scarlet/',
-    'https://lucineta.de/quantus/',
+    'https://juri-halveth.github.io/netzlabor/',
 )
 RETIRED_PRESENTATION = re.compile(
     r'\b(?:unreal|ashbound|astralis|morrowind|realms|halvethrealms|games?|spiel\w*|игр\w*)\b',

@@ -19,7 +19,7 @@ Unter Halveth entwickle ich mit KI-Unterstützung Modelle und Experimente. LUCIN
 
 <p align="center">
 <a href="https://juri-halveth.github.io/halveth-field-difference-lab/" aria-label="Field Difference Lab — Bewegungen vergleichen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-field.de.svg?v=a6fea45a0274" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/halveth-scarlet/" aria-label="Zustandsraum — Textvarianten testen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-state.de.svg?v=5343cc8d0424" alt="" align="middle" width="392" height="84" /></a><br />
-<a href="https://lucineta.de/quantus/" aria-label="Lucineta-Station — Quantus-Blöcke erkunden"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-station.de.svg?v=51d0c955ce12" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/arbeiten/#gegenprobe" aria-label="Gegenprobe — Drei Meldungen vergleichen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-review.de.svg?v=68e03def47eb" alt="" align="middle" width="392" height="84" /></a>
+<a href="https://juri-halveth.github.io/netzlabor/" aria-label="Lucineta-Station — QBQ und GNR vergleichen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-station.de.svg?v=d15ab897f0ef" alt="" align="middle" width="392" height="84" /></a> <a href="https://juri-halveth.github.io/arbeiten/#gegenprobe" aria-label="Gegenprobe — Drei Meldungen vergleichen"><img src="https://raw.githubusercontent.com/Juri-Halveth/Juri-Halveth/main/assets/link-review.de.svg?v=68e03def47eb" alt="" align="middle" width="392" height="84" /></a>
 </p>
 
 <div align="left">
@@ -30,7 +30,7 @@ Unter Halveth entwickle ich mit KI-Unterstützung Modelle und Experimente. LUCIN
 - [Lernstudio](https://gratis-lernen.de/#home) · [Code](https://github.com/Juri-Halveth/lernstudio) · [Prüfung](https://github.com/Juri-Halveth/lernstudio#prüfung-und-grenzen)
 - [Field Difference Lab](https://juri-halveth.github.io/halveth-field-difference-lab/) · [Code](https://github.com/Juri-Halveth/halveth-field-difference-lab) · [Modelltests](https://github.com/Juri-Halveth/halveth-field-difference-lab/blob/main/physics.test.mjs)
 - [Zustandsraum](https://juri-halveth.github.io/halveth-scarlet/) · [Code](https://github.com/Juri-Halveth/halveth-scarlet) · [Funktionen](https://github.com/Juri-Halveth/halveth-scarlet/blob/main/docs/FUNCTION_ROOM.md)
-- [Lucineta-Station](https://lucineta.de/quantus/) · [Code](https://lucineta.de/quantus/lucineta-blockraum-source.zip) · [Prüfsummen](https://lucineta.de/quantus/blockraum-SHA256SUMS.txt)
+- [Lucineta-Station](https://juri-halveth.github.io/netzlabor/) · [Code](https://juri-halveth.github.io/netzlabor/download/lucineta.rs) · [Prüfsummen](https://juri-halveth.github.io/netzlabor/download/SHA256SUMS.txt)
 - [Gegenprobe](https://juri-halveth.github.io/arbeiten/#gegenprobe) · [Code](https://github.com/Juri-Halveth/Juri-Halveth.github.io/blob/main/gegenprobe.js)
 
 </div>
